@@ -1,0 +1,380 @@
+[
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 0.39999998,
+    "end_sec": 0.9,
+    "text": "Hello?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9837175
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 1.52,
+    "end_sec": 2.34,
+    "text": "Hello, ma'am.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8926867
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 4.24,
+    "end_sec": 4.74,
+    "text": "Hello?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9923713
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 5.04,
+    "end_sec": 7.06,
+    "text": "Hello. Am I speaking with Kartikeya?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.92656344
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 7.6,
+    "end_sec": 8.42,
+    "text": "Yes, ma'am.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.5,
+    "confidence": 0.9993888
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 10.0,
+    "end_sec": 10.5,
+    "text": "Kartikeya,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.898065
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 10.8,
+    "end_sec": 11.94,
+    "text": "Anjali Desaiid,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.78386855
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 12.385,
+    "end_sec": 20.565,
+    "text": "program adviser calling from CRYO. You had expressed interest in our programs recently, and I've been assigned as your personal adviser. Do you have five minutes?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9815643
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 22.705,
+    "end_sec": 23.445,
+    "text": "Yes, ma'am.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.5,
+    "confidence": 0.998625
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 25.185001,
+    "end_sec": 25.685001,
+    "text": "Great.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.9997764
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 26.07,
+    "end_sec": 38.89,
+    "text": "So before I tell you how Crayo enables its learners to build the kind of projects that a developer earning 20 to 25 LPA does on a daily basis, I'd love to understand your profile a little better. Would that be okay?",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.0238,
+    "confidence": 0.98800904
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 41.085,
+    "end_sec": 41.905,
+    "text": "Yes, ma'am.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.5,
+    "confidence": 0.9993975
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 50.684998,
+    "end_sec": 53.664997,
+    "text": "Perfect. What are you currently doing? Are you working,",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.1111,
+    "confidence": 0.9946736
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 54.18,
+    "end_sec": 56.68,
+    "text": "studying, or in between roles right now?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9961327
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 59.219997,
+    "end_sec": 60.44,
+    "text": "Looking for a job.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.96321976
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 67.875,
+    "end_sec": 73.175,
+    "text": "Got it. How long have you been looking for a job, and what has been the hardest part so far?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.97736025
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 76.275,
+    "end_sec": 79.095,
+    "text": "Means I am 23 password. So",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.7562056
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 82.24,
+    "end_sec": 83.78,
+    "text": "means the password has been",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.97292644
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 84.88,
+    "end_sec": 85.86,
+    "text": "hard for me.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99566793
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 88.4,
+    "end_sec": 89.12,
+    "text": "It seems like",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9957719
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 92.564995,
+    "end_sec": 97.145,
+    "text": "I understand. Job searching can be really challenging. Have you been applying to companies?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.98986137
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 97.445,
+    "end_sec": 98.585,
+    "text": "Were you getting shortlisted?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.98447555
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 100.80499,
+    "end_sec": 102.424995,
+    "text": "Yeah. I applied for something.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9075419
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 107.649994,
+    "end_sec": 113.42999,
+    "text": "That's good to hear. How long have you been applying, and do you feel like you're getting the responses you hoped for?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.988575
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 116.369995,
+    "end_sec": 120.229996,
+    "text": "Yeah. I have watched through some interview, but, I did not get to final.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9042357
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 124.255,
+    "end_sec": 131.955,
+    "text": "I see. Which rounds are you struggling with the most, like DSA, the technical interview, system design, or take home assignments?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9791173
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 136.22,
+    "end_sec": 137.52,
+    "text": "I mean, I'll just come to",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.75791293
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 138.54001,
+    "end_sec": 140.8,
+    "text": "technical, but not that long.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8867733
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 144.14,
+    "end_sec": 152.39499,
+    "text": "Got it. It sounds like you're on the right track. What made you explore cryo? Is there a particular goal or challenge on your mind that you're hoping to address?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9922427
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 155.415,
+    "end_sec": 156.555,
+    "text": "Since I was looking",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.84243417
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 157.575,
+    "end_sec": 159.03499,
+    "text": "for a course like that",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.991521
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 161.37,
+    "end_sec": 165.55,
+    "text": "to improve my That makes sense. Based on what you've shared, it sounds like",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9679085
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 168.01,
+    "end_sec": 170.11,
+    "text": "That makes complete sense, Kartikya.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8607386
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 170.81,
+    "end_sec": 175.425,
+    "text": "Based on what you've shared, it sounds like you're looking to enhance your skills",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9990529
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 175.805,
+    "end_sec": 177.345,
+    "text": "to improve your job prospects.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9880413
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 177.805,
+    "end_sec": 181.425,
+    "text": "The good news is that cryo has helped many people in similar situations",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.97063625
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 182.285,
+    "end_sec": 183.905,
+    "text": "make that transition successfully.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9620968
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 184.205,
+    "end_sec": 193.95,
+    "text": "Before anyone joins our program, we invite them to a free trial workshop. It's hands on on the actual cryo platform where you get to experience how we teach through real projects.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.97591007
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 194.41,
+    "end_sec": 201.47,
+    "text": "At the end, you'll receive a personalized road map for your career and your specific goals. Would you be open to attending one?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99297374
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 204.075,
+    "end_sec": 205.935,
+    "text": "Is it offline work offline?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8500621
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 210.95499,
+    "end_sec": 220.43,
+    "text": "No. The trial workshop is fully online. You can join from the comfort of your home. It's designed to give you a real feel of how cryo works. Would you like to book a slot for it?",
+    "sentiment_label": "negative",
+    "sentiment_score": -0.027,
+    "confidence": 0.98223245
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 224.45094,
+    "end_sec": 224.95094,
+    "text": "Yeah.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99735665
+  }
+]

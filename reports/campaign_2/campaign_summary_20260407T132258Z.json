@@ -1,0 +1,53 @@
+{
+  "campaign_id": 2,
+  "campaign_name": "Voice AI Assignment Retry",
+  "client_name": "Crio",
+  "total_calls": 28,
+  "processed_calls": 28,
+  "avg_commitment_score": 54.46,
+  "avg_attendance_risk_score": 65.45,
+  "avg_booking_quality_score": 59.43,
+  "processing_breakdown": {
+    "completed": 28
+  },
+  "booking_outcomes": {
+    "unknown": 28
+  },
+  "attendance_outcomes": {
+    "unknown": 28
+  },
+  "risk_breakdown": {
+    "high": 18,
+    "medium": 9,
+    "low": 1
+  },
+  "top_friction_tags": {
+    "price_objection": 21,
+    "timing_conflict": 1
+  },
+  "top_objection_tags": {
+    "price_objection": 21,
+    "schedule_objection": 1
+  },
+  "high_risk_examples": [
+    {
+      "external_call_id": "mmsv5iqf81AfS2",
+      "attendance_risk_score": 91.5,
+      "booking_outcome": "",
+      "attendance_outcome": ""
+    },
+    {
+      "external_call_id": "mmsv5iqfXfcChr",
+      "attendance_risk_score": 78.5,
+      "booking_outcome": "",
+      "attendance_outcome": ""
+    },
+    {
+      "external_call_id": "mmsv5iqfBhhGx5",
+      "attendance_risk_score": 77.75,
+      "booking_outcome": "",
+      "attendance_outcome": ""
+    }
+  ],
+  "attendance_comparison": {}
+}

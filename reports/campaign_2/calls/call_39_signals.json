@@ -1,0 +1,29 @@
+{
+  "id": 11,
+  "call_id": 39,
+  "commitment_score": 50.0,
+  "attendance_risk_score": 77.0,
+  "booking_quality_score": 51.0,
+  "confusion_score": 0.0,
+  "objection_score": 0.0,
+  "booking_clarity_score": 25.0,
+  "reminder_confirmed": false,
+  "slot_repeated_back": false,
+  "next_steps_explained": false,
+  "candidate_questions_count": 0,
+  "weak_commitment_flag": false,
+  "friction_tags_json": [],
+  "objection_tags_json": [],
+  "risk_flags_json": [
+    "missing_reminder_confirmation",
+    "missing_slot_repeat_back"
+  ],
+  "score_reasons_json": [
+    "Customer did not repeat slot details.",
+    "Reminder channel was not confirmed.",
+    "Next steps were not clearly explained.",
+    "Long pauses suggest hesitation before agreement.",
+    "Customer spoke very little relative to the agent."
+  ],
+  "created_at": "2026-04-07 13:21:00.995394"
+}

@@ -1,0 +1,29 @@
+# Internal Campaign Report: {{ campaign.name }}
+
+Client: {{ campaign.client_name }}
+
+## Funnel Summary
+- Total calls: {{ summary.total_calls }}
+- Processed calls: {{ summary.processed_calls }}
+- Booking outcomes: {{ summary.booking_outcomes }}
+- Attendance outcomes: {{ summary.attendance_outcomes }}
+- Risk breakdown: {{ summary.risk_breakdown }}
+
+## Pattern Analysis
+- Average commitment score: {{ summary.avg_commitment_score }}
+- Average attendance risk score: {{ summary.avg_attendance_risk_score }}
+- Average booking quality score: {{ summary.avg_booking_quality_score }}
+- Top friction tags: {{ summary.top_friction_tags }}
+- Top objection tags: {{ summary.top_objection_tags }}
+
+## High-Risk Examples
+{% for item in summary.high_risk_examples %}
+- {{ item.external_call_id }}: risk {{ item.attendance_risk_score }}, booking {{ item.booking_outcome }}, attendance {{ item.attendance_outcome }}
+{% else %}
+- No completed calls available yet.
+{% endfor %}
+
+## Recommendations
+- Reinforce slot repeat-back and reminder confirmation on every booking call.
+- Reduce agent dominance on high-risk calls with more explicit customer confirmation prompts.
+- Review friction tags with operations to remove avoidable timing and location confusion.

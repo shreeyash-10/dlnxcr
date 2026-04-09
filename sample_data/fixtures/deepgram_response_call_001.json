@@ -1,0 +1,47 @@
+{
+  "results": {
+    "languages": ["en"],
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Hello, I am calling regarding your appointment request. Your appointment is booked for Tuesday at 10 am and we will send a WhatsApp reminder. Okay yes Tuesday at 10 am works for me. Please arrive ten minutes early and bring your ID. Perfect, see you then.",
+            "confidence": 0.98,
+            "utterances": [
+              {
+                "speaker": 0,
+                "start": 0.0,
+                "end": 3.0,
+                "transcript": "Hello, I am calling regarding your appointment request."
+              },
+              {
+                "speaker": 0,
+                "start": 3.1,
+                "end": 7.0,
+                "transcript": "Your appointment is booked for Tuesday at 10 am and we will send a WhatsApp reminder."
+              },
+              {
+                "speaker": 1,
+                "start": 7.1,
+                "end": 9.6,
+                "transcript": "Okay yes Tuesday at 10 am works for me."
+              },
+              {
+                "speaker": 0,
+                "start": 9.8,
+                "end": 12.3,
+                "transcript": "Please arrive ten minutes early and bring your ID."
+              },
+              {
+                "speaker": 1,
+                "start": 12.5,
+                "end": 13.4,
+                "transcript": "Perfect, see you then."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

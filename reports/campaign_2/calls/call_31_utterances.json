@@ -1,0 +1,398 @@
+[
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 0.08,
+    "end_sec": 1.14,
+    "text": "Hello? Hello?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9722868
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 2.0,
+    "end_sec": 6.5,
+    "text": "Hello? Hello. Am I speaking with Ashish? This is Angelie from Crio, your program adviser.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.94009113
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 6.96,
+    "end_sec": 10.58,
+    "text": "I noticed you wanted to explore more about Crio through LinkedIn.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9759638
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 10.96,
+    "end_sec": 15.285,
+    "text": "So I'm here to guide you on your learning journey. Do you have about five minutes right now?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9995651
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 16.485,
+    "end_sec": 16.985,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.9997598
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 18.404999,
+    "end_sec": 31.61,
+    "text": "Great. So before I tell you how Crio enables its learners to build the kind of projects that a developer earning 20 to 25 LPA does on a daily basis, I'd love to understand your profile a little better. Would that be okay? I'll",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.0455,
+    "confidence": 0.97833973
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 38.15,
+    "end_sec": 39.690002,
+    "text": "I'll learn to the project,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.76148266
+  },
+  {
+    "speaker_label": "speaker_2",
+    "start_sec": 40.79,
+    "end_sec": 42.17,
+    "text": "oil and gas agency",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.7828723
+  },
+  {
+    "speaker_label": "speaker_2",
+    "start_sec": 43.43,
+    "end_sec": 44.09,
+    "text": "in foreign.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.91169405
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 48.405,
+    "end_sec": 48.905,
+    "text": "Hello?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9936031
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 50.964996,
+    "end_sec": 55.144997,
+    "text": "Got it. It sounds like you have some experience with projects. Just to clarify,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.997443
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 55.445,
+    "end_sec": 57.464996,
+    "text": "are you currently working, studying,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9938548
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 57.765,
+    "end_sec": 59.625,
+    "text": "or in between roles right now?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9969304
+  },
+  {
+    "speaker_label": "speaker_2",
+    "start_sec": 60.004997,
+    "end_sec": 60.905,
+    "text": "Studying yesterday.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9474741
+  },
+  {
+    "speaker_label": "speaker_2",
+    "start_sec": 63.449997,
+    "end_sec": 65.31,
+    "text": "Electrical engineering pass out.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8732835
+  },
+  {
+    "speaker_label": "speaker_2",
+    "start_sec": 66.49,
+    "end_sec": 67.63,
+    "text": "Batch twenty twenty.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.85125345
+  },
+  {
+    "speaker_label": "speaker_2",
+    "start_sec": 68.09,
+    "end_sec": 70.75,
+    "text": "24 pass out batch. Thanks for sharing.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.1429,
+    "confidence": 0.9769401
+  },
+  {
+    "speaker_label": "speaker_2",
+    "start_sec": 72.97,
+    "end_sec": 73.47,
+    "text": "Hello?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9954411
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 73.85,
+    "end_sec": 74.909996,
+    "text": "Thanks for sharing.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.3333,
+    "confidence": 0.99813765
+  },
+  {
+    "speaker_label": "speaker_2",
+    "start_sec": 75.745,
+    "end_sec": 77.045,
+    "text": "Yeah. Thanks for sharing.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.25,
+    "confidence": 0.8644781
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 79.025,
+    "end_sec": 83.045,
+    "text": "Got it. Ashish. So you're currently studying electrical engineering and",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.974996
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 84.545,
+    "end_sec": 90.99,
+    "text": "Yes. Got it. Ashish. So you're currently studying electrical engineering and will graduate in 2024.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.0667,
+    "confidence": 0.9330597
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 91.31,
+    "end_sec": 95.009995,
+    "text": "What made you explore cryo? Is there a particular goal or challenge",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.97580576
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 97.07,
+    "end_sec": 102.83,
+    "text": "Got it, Ashish. So you're currently studying electrical engineering and will graduate in 2024.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.95344937
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 102.83,
+    "end_sec": 107.895,
+    "text": "That's a solid background. What made you explore cryo? Is there a particular goal or challenge",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.98472255
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 108.354996,
+    "end_sec": 110.615,
+    "text": "on your mind regarding your career in tech?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99818766
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 111.314995,
+    "end_sec": 111.814995,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.9990403
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 123.729996,
+    "end_sec": 124.229996,
+    "text": "Language",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.71957487
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 150.06,
+    "end_sec": 150.56,
+    "text": "project",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.39713204
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 151.82,
+    "end_sec": 152.32,
+    "text": "coding",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.34001562
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 152.86,
+    "end_sec": 153.36,
+    "text": "high.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.47089356
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 154.155,
+    "end_sec": 154.655,
+    "text": "No.",
+    "sentiment_label": "negative",
+    "sentiment_score": -1.0,
+    "confidence": 0.9926444
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 191.205,
+    "end_sec": 191.705,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.93633187
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 216.715,
+    "end_sec": 217.215,
+    "text": "Development.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.5481894
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 217.595,
+    "end_sec": 218.415,
+    "text": "QA automation,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8153064
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 219.035,
+    "end_sec": 220.735,
+    "text": "our data analytics program",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.94884974
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 223.11499,
+    "end_sec": 223.61499,
+    "text": "development",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.6828356
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 224.075,
+    "end_sec": 224.575,
+    "text": "program.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8894829
+  },
+  {
+    "speaker_label": "speaker_2",
+    "start_sec": 230.01,
+    "end_sec": 230.51,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.9207102
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 273.625,
+    "end_sec": 274.125,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.75304073
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 290.55,
+    "end_sec": 291.05,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.85213447
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 294.38998,
+    "end_sec": 294.88998,
+    "text": "Shandar.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.6816068
+  },
+  {
+    "speaker_label": "speaker_2",
+    "start_sec": 308.56998,
+    "end_sec": 309.06998,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.84335995
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 332.265,
+    "end_sec": 333.885,
+    "text": "Hey. Are you still there?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.98920524
+  }
+]

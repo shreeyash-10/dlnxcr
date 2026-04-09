@@ -1,0 +1,452 @@
+[
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 0.56,
+    "end_sec": 1.06,
+    "text": "Hello?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9928825
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 1.92,
+    "end_sec": 2.42,
+    "text": "Hello?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.92447096
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 4.48,
+    "end_sec": 17.074999,
+    "text": "Hello. Am I speaking with Ganda Palli? Yes. This is Angelie from CRYO, your program adviser. I can see you expressed interest in our programs recently, and I'm here to help guide you through your learning journey. Do you have about five minutes right now?",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.0222,
+    "confidence": 0.9603021
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 17.375,
+    "end_sec": 17.875,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.97797996
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 19.695,
+    "end_sec": 32.15,
+    "text": "Great. So before I tell you how Crio enables its learners to build the kind of projects that a developer earning 20 to 25 LPA does on a daily basis, I'd love to understand your profile a little better. Would that be okay?",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.0465,
+    "confidence": 0.9822025
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 32.690002,
+    "end_sec": 40.07,
+    "text": "Yes. I understand, Gandapalli. If you have something specific on your mind or if there's another way I can assist you, please let me know.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.04,
+    "confidence": 0.97859836
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 40.61,
+    "end_sec": 41.11,
+    "text": "Okay.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.9841167
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 50.985,
+    "end_sec": 58.845,
+    "text": "Thank you for that. To start, could you share what you are currently doing? Are you working, studying, or in between roles right now?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9949946
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 59.79,
+    "end_sec": 60.690002,
+    "text": "Currently, I'm working",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9900651
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 61.31,
+    "end_sec": 62.530003,
+    "text": "with a Java developer.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.6311076
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 71.31,
+    "end_sec": 76.735,
+    "text": "That's great to hear. How many years of experience do you have in total as a Java developer?",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.0556,
+    "confidence": 0.99935806
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 77.755,
+    "end_sec": 79.935,
+    "text": "It's total five years of experience.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9628659
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 89.58,
+    "end_sec": 92.08,
+    "text": "Got it. That's a solid amount of experience.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.96783113
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 92.46001,
+    "end_sec": 94.880005,
+    "text": "What kind of work do you do day to day in your role?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9650246
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 97.26,
+    "end_sec": 98.72,
+    "text": "Like, I used to create,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8999344
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 99.26,
+    "end_sec": 101.600006,
+    "text": "APIs and working on a scan,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.6056854
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 103.545,
+    "end_sec": 104.045,
+    "text": "creating,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8431456
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 104.345,
+    "end_sec": 106.924995,
+    "text": "writing a for the discovery",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.7795736
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 107.705,
+    "end_sec": 108.445,
+    "text": "and also,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.62159896
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 110.265,
+    "end_sec": 113.405,
+    "text": "something related to, if any That sounds interesting.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.98059464
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 113.705,
+    "end_sec": 115.965,
+    "text": "Have you done any coding or worked on?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.98738444
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 118.170006,
+    "end_sec": 118.670006,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.9230993
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 119.130005,
+    "end_sec": 124.11,
+    "text": "I see. Have you done any coding or worked on technical projects beyond your current role?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9722476
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 124.73,
+    "end_sec": 126.350006,
+    "text": "Yes. I have worked on.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.2,
+    "confidence": 0.9398079
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 129.25499,
+    "end_sec": 130.635,
+    "text": "That's great to hear.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.25,
+    "confidence": 0.99988145
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 130.935,
+    "end_sec": 133.83499,
+    "text": "Could you tell me a bit more about the projects you've worked on?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99937624
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 134.69499,
+    "end_sec": 136.795,
+    "text": "I have worked for, JPMorgan",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9058034
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 137.33499,
+    "end_sec": 138.555,
+    "text": "and, PMC.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.70737594
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 144.18001,
+    "end_sec": 144.68001,
+    "text": "Impressive.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9932938
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 145.06,
+    "end_sec": 151.8,
+    "text": "It sounds like you've had some valuable experience. What made you explore cryo? Is there a particular goal or challenge on your mind?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9895263
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 156.99501,
+    "end_sec": 159.895,
+    "text": "I think the line may have cut out. Can you hear me now?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.96884835
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 160.595,
+    "end_sec": 161.095,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.96047235
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 163.475,
+    "end_sec": 171.15501,
+    "text": "Great. So I was asking what made you explore cryo? Is there a particular goal or challenge you're facing in your career right now? To,",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.04,
+    "confidence": 0.9637043
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 171.71501,
+    "end_sec": 172.91,
+    "text": "explore, for, like,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8706522
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 174.01,
+    "end_sec": 174.91,
+    "text": "more practice.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.6158199
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 187.465,
+    "end_sec": 192.605,
+    "text": "I understand. You're looking to enhance your skills for better opportunities and packages.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99345523
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 192.905,
+    "end_sec": 197.805,
+    "text": "What is your current CTC, if you don't mind sharing? And do you have a target number in mind?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9902825
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 199.07,
+    "end_sec": 199.63,
+    "text": "It's six,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8684988
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 200.11,
+    "end_sec": 202.43001,
+    "text": "LPE currently, but I wanted to",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8182116
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 204.67,
+    "end_sec": 207.97,
+    "text": "it's for for the five years experience. It's very low.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.797279
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 208.27,
+    "end_sec": 209.73001,
+    "text": "So I want to",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.94801533
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 210.27,
+    "end_sec": 211.81,
+    "text": "enhance my skills and",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.79677624
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 218.895,
+    "end_sec": 223.55501,
+    "text": "That makes complete sense. Enhancing your skills can definitely open up more opportunities.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.97461957
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 224.175,
+    "end_sec": 233.29001,
+    "text": "Based on what you shared, it sounds like you're ready to take the next step in your career. Before anyone joins our program, we invite them to a free trial workshop.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.98913646
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 233.67,
+    "end_sec": 238.89,
+    "text": "It's hands on on the actual trial platform where you get to experience how we teach through real projects.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.97869533
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 239.27,
+    "end_sec": 246.815,
+    "text": "At the end, you'll receive a personalized road map for your career and your specific CTC goal. Would you be open to attending one?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99138665
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 248.875,
+    "end_sec": 249.375,
+    "text": "Okay.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.99939585
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 256.19,
+    "end_sec": 259.33002,
+    "text": "Wonderful. The next slot is today at 08:30PM.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9941062
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 259.47,
+    "end_sec": 264.13,
+    "text": "That works well for most people since it is after office hours. Shall I book that for you?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99919975
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 264.51,
+    "end_sec": 265.01,
+    "text": "Yes.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.998628
+  }
+]

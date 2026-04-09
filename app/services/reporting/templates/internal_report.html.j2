@@ -1,0 +1,12 @@
+<html>
+  <body>
+    <h1>Internal Campaign Report: {{ campaign.name }}</h1>
+    <p>Client: {{ campaign.client_name }}</p>
+    <p>Total calls: {{ summary.total_calls }}</p>
+    <p>Processed calls: {{ summary.processed_calls }}</p>
+    <p>Average commitment score: {{ summary.avg_commitment_score }}</p>
+    <p>Average attendance risk score: {{ summary.avg_attendance_risk_score }}</p>
+    <p>Top friction tags: {{ summary.top_friction_tags }}</p>
+    <p>Top objection tags: {{ summary.top_objection_tags }}</p>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "results": {
+    "languages": ["en"],
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Hello, I am calling about the booking request. We have a slot on Friday at 4 pm and I can send a reminder. Maybe, I will try but I am not sure because that time is difficult. We can reschedule if needed, but please check your message. Okay, call me later if needed.",
+            "confidence": 0.95,
+            "utterances": [
+              {
+                "speaker": 0,
+                "start": 0.0,
+                "end": 2.8,
+                "transcript": "Hello, I am calling about the booking request."
+              },
+              {
+                "speaker": 0,
+                "start": 2.9,
+                "end": 6.4,
+                "transcript": "We have a slot on Friday at 4 pm and I can send a reminder."
+              },
+              {
+                "speaker": 1,
+                "start": 6.7,
+                "end": 11.2,
+                "transcript": "Maybe, I will try but I am not sure because that time is difficult."
+              },
+              {
+                "speaker": 0,
+                "start": 11.8,
+                "end": 15.1,
+                "transcript": "We can reschedule if needed, but please check your message."
+              },
+              {
+                "speaker": 1,
+                "start": 15.3,
+                "end": 16.4,
+                "transcript": "Okay, call me later if needed."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

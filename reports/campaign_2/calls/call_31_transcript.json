@@ -1,0 +1,5549 @@
+{
+  "metadata": {
+    "transaction_key": "deprecated",
+    "request_id": "019d6819-b3dd-7cc2-99ac-b9c4f78b2642",
+    "sha256": "8645229547daa359f98bc3fa9cd7fa3c495366550a7fce4a057c21cba850adb0",
+    "created": "2026-04-07T13:20:11.282Z",
+    "duration": 351.97595,
+    "channels": 1,
+    "models": [
+      "1abfe86b-e047-4eed-858a-35e5625b41ee"
+    ],
+    "model_info": {
+      "1abfe86b-e047-4eed-858a-35e5625b41ee": {
+        "name": "2-general-nova",
+        "version": "2024-01-06.5664",
+        "arch": "nova-2"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Hello? Hello? Hello? Hello. Am I speaking with Ashish? This is Angelie from Crio, your program adviser. I noticed you wanted to explore more about Crio through LinkedIn. So I'm here to guide you on your learning journey. Do you have about five minutes right now? Yes. Great. So before I tell you how Crio enables its learners to build the kind of projects that a developer earning 20 to 25 LPA does on a daily basis, I'd love to understand your profile a little better. Would that be okay? I'll I'll learn to the project, oil and gas agency in foreign. Hello? Got it. It sounds like you have some experience with projects. Just to clarify, are you currently working, studying, or in between roles right now? Studying yesterday. Electrical engineering pass out. Batch twenty twenty. 24 pass out batch. Thanks for sharing. Hello? Thanks for sharing. Yeah. Thanks for sharing. Got it. Ashish. So you're currently studying electrical engineering and Yes. Got it. Ashish. So you're currently studying electrical engineering and will graduate in 2024. What made you explore cryo? Is there a particular goal or challenge Got it, Ashish. So you're currently studying electrical engineering and will graduate in 2024. That's a solid background. What made you explore cryo? Is there a particular goal or challenge on your mind regarding your career in tech? Yes. Language project coding high. No. Yes. Development. QA automation, our data analytics program development program. Yes. Yes. Yes. Shandar. Yes. Hey. Are you still there?",
+            "confidence": 0.998374,
+            "words": [
+              {
+                "word": "hello",
+                "start": 0.08,
+                "end": 0.58,
+                "confidence": 0.9634012,
+                "speaker": 0,
+                "speaker_confidence": 0.21625668,
+                "punctuated_word": "Hello?"
+              },
+              {
+                "word": "hello",
+                "start": 0.64,
+                "end": 1.14,
+                "confidence": 0.98117244,
+                "speaker": 0,
+                "speaker_confidence": 0.21625668,
+                "punctuated_word": "Hello?"
+              },
+              {
+                "word": "hello",
+                "start": 2.0,
+                "end": 2.48,
+                "confidence": 0.939813,
+                "speaker": 1,
+                "speaker_confidence": 0.47469783,
+                "punctuated_word": "Hello?"
+              },
+              {
+                "word": "hello",
+                "start": 2.48,
+                "end": 2.8,
+                "confidence": 0.9220856,
+                "speaker": 0,
+                "speaker_confidence": 0.57101274,
+                "punctuated_word": "Hello."
+              },
+              {
+                "word": "am",
+                "start": 2.8,
+                "end": 2.96,
+                "confidence": 0.99883085,
+                "speaker": 0,
+                "speaker_confidence": 0.57101274,
+                "punctuated_word": "Am"
+              },
+              {
+                "word": "i",
+                "start": 2.96,
+                "end": 3.12,
+                "confidence": 0.99996305,
+                "speaker": 0,
+                "speaker_confidence": 0.57101274,
+                "punctuated_word": "I"
+              },
+              {
+                "word": "speaking",
+                "start": 3.12,
+                "end": 3.36,
+                "confidence": 0.9999671,
+                "speaker": 0,
+                "speaker_confidence": 0.57101274,
+                "punctuated_word": "speaking"
+              },
+              {
+                "word": "with",
+                "start": 3.36,
+                "end": 3.6,
+                "confidence": 0.9998381,
+                "speaker": 0,
+                "speaker_confidence": 0.57101274,
+                "punctuated_word": "with"
+              },
+              {
+                "word": "ashish",
+                "start": 3.6,
+                "end": 4.08,
+                "confidence": 0.90966564,
+                "speaker": 0,
+                "speaker_confidence": 0.57101274,
+                "punctuated_word": "Ashish?"
+              },
+              {
+                "word": "this",
+                "start": 4.08,
+                "end": 4.16,
+                "confidence": 0.99931777,
+                "speaker": 0,
+                "speaker_confidence": 0.69568545,
+                "punctuated_word": "This"
+              },
+              {
+                "word": "is",
+                "start": 4.16,
+                "end": 4.3199997,
+                "confidence": 0.99989855,
+                "speaker": 0,
+                "speaker_confidence": 0.69568545,
+                "punctuated_word": "is"
+              },
+              {
+                "word": "angelie",
+                "start": 4.3199997,
+                "end": 4.72,
+                "confidence": 0.80853117,
+                "speaker": 0,
+                "speaker_confidence": 0.69568545,
+                "punctuated_word": "Angelie"
+              },
+              {
+                "word": "from",
+                "start": 4.72,
+                "end": 4.96,
+                "confidence": 0.9992106,
+                "speaker": 0,
+                "speaker_confidence": 0.69568545,
+                "punctuated_word": "from"
+              },
+              {
+                "word": "crio",
+                "start": 4.96,
+                "end": 5.3599997,
+                "confidence": 0.56968784,
+                "speaker": 0,
+                "speaker_confidence": 0.69568545,
+                "punctuated_word": "Crio,"
+              },
+              {
+                "word": "your",
+                "start": 5.3599997,
+                "end": 5.6,
+                "confidence": 0.9996433,
+                "speaker": 0,
+                "speaker_confidence": 0.69568545,
+                "punctuated_word": "your"
+              },
+              {
+                "word": "program",
+                "start": 5.6,
+                "end": 6.0,
+                "confidence": 0.99992776,
+                "speaker": 0,
+                "speaker_confidence": 0.69568545,
+                "punctuated_word": "program"
+              },
+              {
+                "word": "adviser",
+                "start": 6.0,
+                "end": 6.5,
+                "confidence": 0.9549875,
+                "speaker": 0,
+                "speaker_confidence": 0.69568545,
+                "punctuated_word": "adviser."
+              },
+              {
+                "word": "i",
+                "start": 6.96,
+                "end": 7.2,
+                "confidence": 0.99737537,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "I"
+              },
+              {
+                "word": "noticed",
+                "start": 7.2,
+                "end": 7.52,
+                "confidence": 0.99630594,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "noticed"
+              },
+              {
+                "word": "you",
+                "start": 7.52,
+                "end": 7.68,
+                "confidence": 0.99956506,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "you"
+              },
+              {
+                "word": "wanted",
+                "start": 7.68,
+                "end": 8.0,
+                "confidence": 0.9997211,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "wanted"
+              },
+              {
+                "word": "to",
+                "start": 8.0,
+                "end": 8.16,
+                "confidence": 0.99981076,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "to"
+              },
+              {
+                "word": "explore",
+                "start": 8.16,
+                "end": 8.559999,
+                "confidence": 0.99982363,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "explore"
+              },
+              {
+                "word": "more",
+                "start": 8.559999,
+                "end": 8.8,
+                "confidence": 0.99991024,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "more"
+              },
+              {
+                "word": "about",
+                "start": 8.8,
+                "end": 9.2,
+                "confidence": 0.99995136,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "about"
+              },
+              {
+                "word": "crio",
+                "start": 9.2,
+                "end": 9.7,
+                "confidence": 0.9976452,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "Crio"
+              },
+              {
+                "word": "through",
+                "start": 9.76,
+                "end": 10.08,
+                "confidence": 0.99716383,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "through"
+              },
+              {
+                "word": "linkedin",
+                "start": 10.08,
+                "end": 10.58,
+                "confidence": 0.74832886,
+                "speaker": 0,
+                "speaker_confidence": 0.7931336,
+                "punctuated_word": "LinkedIn."
+              },
+              {
+                "word": "so",
+                "start": 10.96,
+                "end": 11.12,
+                "confidence": 0.99839884,
+                "speaker": 0,
+                "speaker_confidence": 0.79112315,
+                "punctuated_word": "So"
+              },
+              {
+                "word": "i'm",
+                "start": 11.12,
+                "end": 11.28,
+                "confidence": 0.99828964,
+                "speaker": 0,
+                "speaker_confidence": 0.79112315,
+                "punctuated_word": "I'm"
+              },
+              {
+                "word": "here",
+                "start": 11.28,
+                "end": 11.5199995,
+                "confidence": 0.9999114,
+                "speaker": 0,
+                "speaker_confidence": 0.79112315,
+                "punctuated_word": "here"
+              },
+              {
+                "word": "to",
+                "start": 11.5199995,
+                "end": 11.599999,
+                "confidence": 0.99971133,
+                "speaker": 0,
+                "speaker_confidence": 0.79112315,
+                "punctuated_word": "to"
+              },
+              {
+                "word": "guide",
+                "start": 11.599999,
+                "end": 11.84,
+                "confidence": 0.99991095,
+                "speaker": 0,
+                "speaker_confidence": 0.79112315,
+                "punctuated_word": "guide"
+              },
+              {
+                "word": "you",
+                "start": 11.84,
+                "end": 12.0,
+                "confidence": 0.9998211,
+                "speaker": 0,
+                "speaker_confidence": 0.79112315,
+                "punctuated_word": "you"
+              },
+              {
+                "word": "on",
+                "start": 12.0,
+                "end": 12.16,
+                "confidence": 0.9999219,
+                "speaker": 0,
+                "speaker_confidence": 0.79112315,
+                "punctuated_word": "on"
+              },
+              {
+                "word": "your",
+                "start": 12.16,
+                "end": 12.32,
+                "confidence": 0.999918,
+                "speaker": 0,
+                "speaker_confidence": 0.79112315,
+                "punctuated_word": "your"
+              },
+              {
+                "word": "learning",
+                "start": 12.32,
+                "end": 12.639999,
+                "confidence": 0.99931693,
+                "speaker": 0,
+                "speaker_confidence": 0.79112315,
+                "punctuated_word": "learning"
+              },
+              {
+                "word": "journey",
+                "start": 12.639999,
+                "end": 13.139999,
+                "confidence": 0.99987006,
+                "speaker": 0,
+                "speaker_confidence": 0.79112315,
+                "punctuated_word": "journey."
+              },
+              {
+                "word": "do",
+                "start": 13.36,
+                "end": 13.5199995,
+                "confidence": 0.9996006,
+                "speaker": 0,
+                "speaker_confidence": 0.5952624,
+                "punctuated_word": "Do"
+              },
+              {
+                "word": "you",
+                "start": 13.5199995,
+                "end": 13.679999,
+                "confidence": 0.99992704,
+                "speaker": 0,
+                "speaker_confidence": 0.5952624,
+                "punctuated_word": "you"
+              },
+              {
+                "word": "have",
+                "start": 13.679999,
+                "end": 13.92,
+                "confidence": 0.9999745,
+                "speaker": 0,
+                "speaker_confidence": 0.5952624,
+                "punctuated_word": "have"
+              },
+              {
+                "word": "about",
+                "start": 13.92,
+                "end": 14.16,
+                "confidence": 0.99823844,
+                "speaker": 0,
+                "speaker_confidence": 0.5952624,
+                "punctuated_word": "about"
+              },
+              {
+                "word": "five",
+                "start": 14.16,
+                "end": 14.32,
+                "confidence": 0.9997671,
+                "speaker": 0,
+                "speaker_confidence": 0.5952624,
+                "punctuated_word": "five"
+              },
+              {
+                "word": "minutes",
+                "start": 14.32,
+                "end": 14.639999,
+                "confidence": 0.9999558,
+                "speaker": 0,
+                "speaker_confidence": 0.5952624,
+                "punctuated_word": "minutes"
+              },
+              {
+                "word": "right",
+                "start": 14.639999,
+                "end": 14.88,
+                "confidence": 0.99969923,
+                "speaker": 0,
+                "speaker_confidence": 0.5952624,
+                "punctuated_word": "right"
+              },
+              {
+                "word": "now",
+                "start": 14.88,
+                "end": 15.285,
+                "confidence": 0.99993855,
+                "speaker": 0,
+                "speaker_confidence": 0.5952624,
+                "punctuated_word": "now?"
+              },
+              {
+                "word": "yes",
+                "start": 16.485,
+                "end": 16.985,
+                "confidence": 0.9997598,
+                "speaker": 1,
+                "speaker_confidence": 0.21086001,
+                "punctuated_word": "Yes."
+              },
+              {
+                "word": "great",
+                "start": 18.404999,
+                "end": 18.904999,
+                "confidence": 0.99845445,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "Great."
+              },
+              {
+                "word": "so",
+                "start": 18.965,
+                "end": 19.205,
+                "confidence": 0.99934596,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "So"
+              },
+              {
+                "word": "before",
+                "start": 19.205,
+                "end": 19.445,
+                "confidence": 0.99957865,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "before"
+              },
+              {
+                "word": "i",
+                "start": 19.445,
+                "end": 19.525,
+                "confidence": 0.9999604,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "I"
+              },
+              {
+                "word": "tell",
+                "start": 19.525,
+                "end": 19.685,
+                "confidence": 0.9999125,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "tell"
+              },
+              {
+                "word": "you",
+                "start": 19.685,
+                "end": 19.845,
+                "confidence": 0.9999218,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "you"
+              },
+              {
+                "word": "how",
+                "start": 19.845,
+                "end": 20.085,
+                "confidence": 0.998998,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "how"
+              },
+              {
+                "word": "crio",
+                "start": 20.085,
+                "end": 20.404999,
+                "confidence": 0.6075635,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "Crio"
+              },
+              {
+                "word": "enables",
+                "start": 20.404999,
+                "end": 20.805,
+                "confidence": 0.97510445,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "enables"
+              },
+              {
+                "word": "its",
+                "start": 20.805,
+                "end": 21.045,
+                "confidence": 0.99711835,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "its"
+              },
+              {
+                "word": "learners",
+                "start": 21.045,
+                "end": 21.365,
+                "confidence": 0.9956255,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "learners"
+              },
+              {
+                "word": "to",
+                "start": 21.365,
+                "end": 21.445,
+                "confidence": 0.99988186,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "to"
+              },
+              {
+                "word": "build",
+                "start": 21.445,
+                "end": 21.685,
+                "confidence": 0.9995598,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "build"
+              },
+              {
+                "word": "the",
+                "start": 21.685,
+                "end": 21.765,
+                "confidence": 0.9816523,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "the"
+              },
+              {
+                "word": "kind",
+                "start": 21.765,
+                "end": 22.005,
+                "confidence": 0.99459404,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "kind"
+              },
+              {
+                "word": "of",
+                "start": 22.005,
+                "end": 22.164999,
+                "confidence": 0.9998301,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "of"
+              },
+              {
+                "word": "projects",
+                "start": 22.164999,
+                "end": 22.485,
+                "confidence": 0.99613744,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "projects"
+              },
+              {
+                "word": "that",
+                "start": 22.485,
+                "end": 22.645,
+                "confidence": 0.99937916,
+                "speaker": 0,
+                "speaker_confidence": 0.7963064,
+                "punctuated_word": "that"
+              },
+              {
+                "word": "a",
+                "start": 22.645,
+                "end": 22.805,
+                "confidence": 0.9662823,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "developer",
+                "start": 22.805,
+                "end": 23.285,
+                "confidence": 0.99983704,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "developer"
+              },
+              {
+                "word": "earning",
+                "start": 23.285,
+                "end": 23.605,
+                "confidence": 0.9980317,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "earning"
+              },
+              {
+                "word": "20",
+                "start": 23.605,
+                "end": 24.005001,
+                "confidence": 0.99854577,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "20"
+              },
+              {
+                "word": "to",
+                "start": 24.005001,
+                "end": 24.165,
+                "confidence": 0.99920636,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "to"
+              },
+              {
+                "word": "25",
+                "start": 24.165,
+                "end": 24.884998,
+                "confidence": 0.999777,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "25"
+              },
+              {
+                "word": "lpa",
+                "start": 24.884998,
+                "end": 25.365,
+                "confidence": 0.98671377,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "LPA"
+              },
+              {
+                "word": "does",
+                "start": 25.365,
+                "end": 25.685,
+                "confidence": 0.9984043,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "does"
+              },
+              {
+                "word": "on",
+                "start": 25.685,
+                "end": 25.845,
+                "confidence": 0.99918574,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "on"
+              },
+              {
+                "word": "a",
+                "start": 25.845,
+                "end": 25.925,
+                "confidence": 0.99980694,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "daily",
+                "start": 25.925,
+                "end": 26.325,
+                "confidence": 0.9999653,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "daily"
+              },
+              {
+                "word": "basis",
+                "start": 26.325,
+                "end": 26.825,
+                "confidence": 0.96134317,
+                "speaker": 0,
+                "speaker_confidence": 0.7129791,
+                "punctuated_word": "basis,"
+              },
+              {
+                "word": "i'd",
+                "start": 27.125,
+                "end": 27.365,
+                "confidence": 0.999511,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "I'd"
+              },
+              {
+                "word": "love",
+                "start": 27.365,
+                "end": 27.605,
+                "confidence": 0.9996233,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "love"
+              },
+              {
+                "word": "to",
+                "start": 27.605,
+                "end": 27.765,
+                "confidence": 0.9971456,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "to"
+              },
+              {
+                "word": "understand",
+                "start": 27.765,
+                "end": 28.244999,
+                "confidence": 0.99979705,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "understand"
+              },
+              {
+                "word": "your",
+                "start": 28.244999,
+                "end": 28.485,
+                "confidence": 0.999718,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "your"
+              },
+              {
+                "word": "profile",
+                "start": 28.485,
+                "end": 28.884998,
+                "confidence": 0.999961,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "profile"
+              },
+              {
+                "word": "a",
+                "start": 28.884998,
+                "end": 29.044998,
+                "confidence": 0.9996593,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "little",
+                "start": 29.044998,
+                "end": 29.285,
+                "confidence": 0.9999763,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "little"
+              },
+              {
+                "word": "better",
+                "start": 29.285,
+                "end": 29.765,
+                "confidence": 0.9992899,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "better."
+              },
+              {
+                "word": "would",
+                "start": 29.765,
+                "end": 30.005,
+                "confidence": 0.99958366,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "Would"
+              },
+              {
+                "word": "that",
+                "start": 30.005,
+                "end": 30.165,
+                "confidence": 0.99994755,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "that"
+              },
+              {
+                "word": "be",
+                "start": 30.165,
+                "end": 30.404999,
+                "confidence": 0.9998386,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "be"
+              },
+              {
+                "word": "okay",
+                "start": 30.404999,
+                "end": 30.904999,
+                "confidence": 0.99953896,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "okay?"
+              },
+              {
+                "word": "i'll",
+                "start": 31.11,
+                "end": 31.61,
+                "confidence": 0.60363287,
+                "speaker": 0,
+                "speaker_confidence": 0.590569,
+                "punctuated_word": "I'll"
+              },
+              {
+                "word": "i'll",
+                "start": 38.15,
+                "end": 38.47,
+                "confidence": 0.9143685,
+                "speaker": 1,
+                "speaker_confidence": 0.5258383,
+                "punctuated_word": "I'll"
+              },
+              {
+                "word": "learn",
+                "start": 38.47,
+                "end": 38.87,
+                "confidence": 0.8327054,
+                "speaker": 1,
+                "speaker_confidence": 0.5258383,
+                "punctuated_word": "learn"
+              },
+              {
+                "word": "to",
+                "start": 38.87,
+                "end": 39.03,
+                "confidence": 0.42015085,
+                "speaker": 1,
+                "speaker_confidence": 0.5258383,
+                "punctuated_word": "to"
+              },
+              {
+                "word": "the",
+                "start": 39.03,
+                "end": 39.190002,
+                "confidence": 0.7642279,
+                "speaker": 1,
+                "speaker_confidence": 0.5258383,
+                "punctuated_word": "the"
+              },
+              {
+                "word": "project",
+                "start": 39.190002,
+                "end": 39.690002,
+                "confidence": 0.8759608,
+                "speaker": 1,
+                "speaker_confidence": 0.5258383,
+                "punctuated_word": "project,"
+              },
+              {
+                "word": "oil",
+                "start": 40.79,
+                "end": 40.95,
+                "confidence": 0.62096465,
+                "speaker": 1,
+                "speaker_confidence": 0.5258383,
+                "punctuated_word": "oil"
+              },
+              {
+                "word": "and",
+                "start": 40.95,
+                "end": 41.190002,
+                "confidence": 0.7917886,
+                "speaker": 2,
+                "speaker_confidence": 0.6651135,
+                "punctuated_word": "and"
+              },
+              {
+                "word": "gas",
+                "start": 41.190002,
+                "end": 41.67,
+                "confidence": 0.8556495,
+                "speaker": 2,
+                "speaker_confidence": 0.6651135,
+                "punctuated_word": "gas"
+              },
+              {
+                "word": "agency",
+                "start": 41.67,
+                "end": 42.17,
+                "confidence": 0.86308676,
+                "speaker": 2,
+                "speaker_confidence": 0.6651135,
+                "punctuated_word": "agency"
+              },
+              {
+                "word": "in",
+                "start": 43.43,
+                "end": 43.59,
+                "confidence": 0.83962375,
+                "speaker": 2,
+                "speaker_confidence": 0.6651135,
+                "punctuated_word": "in"
+              },
+              {
+                "word": "foreign",
+                "start": 43.59,
+                "end": 44.09,
+                "confidence": 0.9837643,
+                "speaker": 2,
+                "speaker_confidence": 0.6651135,
+                "punctuated_word": "foreign."
+              },
+              {
+                "word": "hello",
+                "start": 48.405,
+                "end": 48.905,
+                "confidence": 0.9936031,
+                "speaker": 1,
+                "speaker_confidence": 0.51479816,
+                "punctuated_word": "Hello?"
+              },
+              {
+                "word": "got",
+                "start": 50.964996,
+                "end": 51.125,
+                "confidence": 0.99948055,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "Got"
+              },
+              {
+                "word": "it",
+                "start": 51.125,
+                "end": 51.524998,
+                "confidence": 0.9998077,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "it."
+              },
+              {
+                "word": "it",
+                "start": 51.524998,
+                "end": 51.765,
+                "confidence": 0.98158616,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "It"
+              },
+              {
+                "word": "sounds",
+                "start": 51.765,
+                "end": 52.004997,
+                "confidence": 0.99807394,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "sounds"
+              },
+              {
+                "word": "like",
+                "start": 52.004997,
+                "end": 52.245,
+                "confidence": 0.9992957,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "like"
+              },
+              {
+                "word": "you",
+                "start": 52.245,
+                "end": 52.405,
+                "confidence": 0.99994075,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "you"
+              },
+              {
+                "word": "have",
+                "start": 52.405,
+                "end": 52.565,
+                "confidence": 0.99980253,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "have"
+              },
+              {
+                "word": "some",
+                "start": 52.565,
+                "end": 52.805,
+                "confidence": 0.9997702,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "some"
+              },
+              {
+                "word": "experience",
+                "start": 52.805,
+                "end": 53.204998,
+                "confidence": 0.9998673,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "experience"
+              },
+              {
+                "word": "with",
+                "start": 53.204998,
+                "end": 53.445,
+                "confidence": 0.9983631,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "with"
+              },
+              {
+                "word": "projects",
+                "start": 53.445,
+                "end": 53.945,
+                "confidence": 0.99957144,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "projects."
+              },
+              {
+                "word": "just",
+                "start": 54.245,
+                "end": 54.484997,
+                "confidence": 0.9965664,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "Just"
+              },
+              {
+                "word": "to",
+                "start": 54.484997,
+                "end": 54.644997,
+                "confidence": 0.9999136,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "to"
+              },
+              {
+                "word": "clarify",
+                "start": 54.644997,
+                "end": 55.144997,
+                "confidence": 0.99216175,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "clarify,"
+              },
+              {
+                "word": "are",
+                "start": 55.445,
+                "end": 55.605,
+                "confidence": 0.99864274,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "are"
+              },
+              {
+                "word": "you",
+                "start": 55.605,
+                "end": 55.844997,
+                "confidence": 0.9998903,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "you"
+              },
+              {
+                "word": "currently",
+                "start": 55.844997,
+                "end": 56.245,
+                "confidence": 0.99980456,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "currently"
+              },
+              {
+                "word": "working",
+                "start": 56.245,
+                "end": 56.745,
+                "confidence": 0.9934046,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "working,"
+              },
+              {
+                "word": "studying",
+                "start": 56.964996,
+                "end": 57.464996,
+                "confidence": 0.9775319,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "studying,"
+              },
+              {
+                "word": "or",
+                "start": 57.765,
+                "end": 58.004997,
+                "confidence": 0.99966335,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "or"
+              },
+              {
+                "word": "in",
+                "start": 58.004997,
+                "end": 58.085,
+                "confidence": 0.9997148,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "in"
+              },
+              {
+                "word": "between",
+                "start": 58.085,
+                "end": 58.565,
+                "confidence": 0.999959,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "between"
+              },
+              {
+                "word": "roles",
+                "start": 58.565,
+                "end": 58.885,
+                "confidence": 0.9867578,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "roles"
+              },
+              {
+                "word": "right",
+                "start": 58.885,
+                "end": 59.125,
+                "confidence": 0.99648345,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "right"
+              },
+              {
+                "word": "now",
+                "start": 59.125,
+                "end": 59.625,
+                "confidence": 0.9990046,
+                "speaker": 0,
+                "speaker_confidence": 0.89906895,
+                "punctuated_word": "now?"
+              },
+              {
+                "word": "studying",
+                "start": 60.004997,
+                "end": 60.405,
+                "confidence": 0.9007851,
+                "speaker": 2,
+                "speaker_confidence": 0.48739856,
+                "punctuated_word": "Studying"
+              },
+              {
+                "word": "yesterday",
+                "start": 60.405,
+                "end": 60.905,
+                "confidence": 0.99416316,
+                "speaker": 2,
+                "speaker_confidence": 0.48739856,
+                "punctuated_word": "yesterday."
+              },
+              {
+                "word": "electrical",
+                "start": 63.449997,
+                "end": 63.949997,
+                "confidence": 0.99583745,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "Electrical"
+              },
+              {
+                "word": "engineering",
+                "start": 64.009995,
+                "end": 64.509995,
+                "confidence": 0.9570015,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "engineering"
+              },
+              {
+                "word": "pass",
+                "start": 64.65,
+                "end": 64.81,
+                "confidence": 0.8237369,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "pass"
+              },
+              {
+                "word": "out",
+                "start": 64.81,
+                "end": 65.31,
+                "confidence": 0.71655816,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "out."
+              },
+              {
+                "word": "batch",
+                "start": 66.49,
+                "end": 66.81,
+                "confidence": 0.75743735,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "Batch"
+              },
+              {
+                "word": "twenty",
+                "start": 66.81,
+                "end": 67.13,
+                "confidence": 0.99092215,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "twenty"
+              },
+              {
+                "word": "twenty",
+                "start": 67.13,
+                "end": 67.63,
+                "confidence": 0.80540085,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "twenty."
+              },
+              {
+                "word": "24",
+                "start": 68.09,
+                "end": 68.729996,
+                "confidence": 0.9896916,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "24"
+              },
+              {
+                "word": "pass",
+                "start": 68.729996,
+                "end": 68.97,
+                "confidence": 0.94041455,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "pass"
+              },
+              {
+                "word": "out",
+                "start": 68.97,
+                "end": 69.21,
+                "confidence": 0.98472613,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "out"
+              },
+              {
+                "word": "batch",
+                "start": 69.21,
+                "end": 69.71,
+                "confidence": 0.9424248,
+                "speaker": 2,
+                "speaker_confidence": 0.61542845,
+                "punctuated_word": "batch."
+              },
+              {
+                "word": "thanks",
+                "start": 69.77,
+                "end": 70.009995,
+                "confidence": 0.9968562,
+                "speaker": 0,
+                "speaker_confidence": 0.34377718,
+                "punctuated_word": "Thanks"
+              },
+              {
+                "word": "for",
+                "start": 70.009995,
+                "end": 70.25,
+                "confidence": 0.99945635,
+                "speaker": 0,
+                "speaker_confidence": 0.34377718,
+                "punctuated_word": "for"
+              },
+              {
+                "word": "sharing",
+                "start": 70.25,
+                "end": 70.75,
+                "confidence": 0.9850108,
+                "speaker": 0,
+                "speaker_confidence": 0.34377718,
+                "punctuated_word": "sharing."
+              },
+              {
+                "word": "hello",
+                "start": 72.97,
+                "end": 73.47,
+                "confidence": 0.9954411,
+                "speaker": 2,
+                "speaker_confidence": 0.32798803,
+                "punctuated_word": "Hello?"
+              },
+              {
+                "word": "thanks",
+                "start": 73.85,
+                "end": 74.17,
+                "confidence": 0.9993507,
+                "speaker": 0,
+                "speaker_confidence": 0.36096632,
+                "punctuated_word": "Thanks"
+              },
+              {
+                "word": "for",
+                "start": 74.17,
+                "end": 74.409996,
+                "confidence": 0.9997062,
+                "speaker": 0,
+                "speaker_confidence": 0.36096632,
+                "punctuated_word": "for"
+              },
+              {
+                "word": "sharing",
+                "start": 74.409996,
+                "end": 74.909996,
+                "confidence": 0.99535584,
+                "speaker": 0,
+                "speaker_confidence": 0.36096632,
+                "punctuated_word": "sharing."
+              },
+              {
+                "word": "yeah",
+                "start": 75.745,
+                "end": 75.985,
+                "confidence": 0.5757952,
+                "speaker": 2,
+                "speaker_confidence": 0.5966925,
+                "punctuated_word": "Yeah."
+              },
+              {
+                "word": "thanks",
+                "start": 75.985,
+                "end": 76.385,
+                "confidence": 0.88861865,
+                "speaker": 2,
+                "speaker_confidence": 0.5966925,
+                "punctuated_word": "Thanks"
+              },
+              {
+                "word": "for",
+                "start": 76.385,
+                "end": 76.545,
+                "confidence": 0.9968112,
+                "speaker": 2,
+                "speaker_confidence": 0.5966925,
+                "punctuated_word": "for"
+              },
+              {
+                "word": "sharing",
+                "start": 76.545,
+                "end": 77.045,
+                "confidence": 0.99668735,
+                "speaker": 2,
+                "speaker_confidence": 0.5966925,
+                "punctuated_word": "sharing."
+              },
+              {
+                "word": "got",
+                "start": 79.025,
+                "end": 79.185,
+                "confidence": 0.9984694,
+                "speaker": 0,
+                "speaker_confidence": 0.40058404,
+                "punctuated_word": "Got"
+              },
+              {
+                "word": "it",
+                "start": 79.185,
+                "end": 79.665,
+                "confidence": 0.9885738,
+                "speaker": 0,
+                "speaker_confidence": 0.40058404,
+                "punctuated_word": "it."
+              },
+              {
+                "word": "ashish",
+                "start": 79.665,
+                "end": 80.165,
+                "confidence": 0.84776753,
+                "speaker": 0,
+                "speaker_confidence": 0.64588326,
+                "punctuated_word": "Ashish."
+              },
+              {
+                "word": "so",
+                "start": 80.385,
+                "end": 80.545,
+                "confidence": 0.9985684,
+                "speaker": 0,
+                "speaker_confidence": 0.64588326,
+                "punctuated_word": "So"
+              },
+              {
+                "word": "you're",
+                "start": 80.545,
+                "end": 80.784996,
+                "confidence": 0.9969343,
+                "speaker": 0,
+                "speaker_confidence": 0.64588326,
+                "punctuated_word": "you're"
+              },
+              {
+                "word": "currently",
+                "start": 80.784996,
+                "end": 81.185,
+                "confidence": 0.99983215,
+                "speaker": 0,
+                "speaker_confidence": 0.64588326,
+                "punctuated_word": "currently"
+              },
+              {
+                "word": "studying",
+                "start": 81.185,
+                "end": 81.585,
+                "confidence": 0.9988827,
+                "speaker": 0,
+                "speaker_confidence": 0.64588326,
+                "punctuated_word": "studying"
+              },
+              {
+                "word": "electrical",
+                "start": 81.585,
+                "end": 82.065,
+                "confidence": 0.99835867,
+                "speaker": 0,
+                "speaker_confidence": 0.64588326,
+                "punctuated_word": "electrical"
+              },
+              {
+                "word": "engineering",
+                "start": 82.065,
+                "end": 82.545,
+                "confidence": 0.99991035,
+                "speaker": 0,
+                "speaker_confidence": 0.64588326,
+                "punctuated_word": "engineering"
+              },
+              {
+                "word": "and",
+                "start": 82.545,
+                "end": 83.045,
+                "confidence": 0.9226627,
+                "speaker": 0,
+                "speaker_confidence": 0.64588326,
+                "punctuated_word": "and"
+              },
+              {
+                "word": "yes",
+                "start": 84.545,
+                "end": 84.945,
+                "confidence": 0.7300198,
+                "speaker": 0,
+                "speaker_confidence": 0.36321414,
+                "punctuated_word": "Yes."
+              },
+              {
+                "word": "got",
+                "start": 84.945,
+                "end": 85.104996,
+                "confidence": 0.93481666,
+                "speaker": 0,
+                "speaker_confidence": 0.36321414,
+                "punctuated_word": "Got"
+              },
+              {
+                "word": "it",
+                "start": 85.104996,
+                "end": 85.265,
+                "confidence": 0.8413503,
+                "speaker": 0,
+                "speaker_confidence": 0.36321414,
+                "punctuated_word": "it."
+              },
+              {
+                "word": "ashish",
+                "start": 85.265,
+                "end": 85.765,
+                "confidence": 0.9923944,
+                "speaker": 0,
+                "speaker_confidence": 0.36321414,
+                "punctuated_word": "Ashish."
+              },
+              {
+                "word": "so",
+                "start": 85.985,
+                "end": 86.305,
+                "confidence": 0.5770769,
+                "speaker": 0,
+                "speaker_confidence": 0.69560647,
+                "punctuated_word": "So"
+              },
+              {
+                "word": "you're",
+                "start": 86.305,
+                "end": 86.465,
+                "confidence": 0.99899447,
+                "speaker": 0,
+                "speaker_confidence": 0.69560647,
+                "punctuated_word": "you're"
+              },
+              {
+                "word": "currently",
+                "start": 86.465,
+                "end": 86.945,
+                "confidence": 0.9997372,
+                "speaker": 0,
+                "speaker_confidence": 0.69560647,
+                "punctuated_word": "currently"
+              },
+              {
+                "word": "studying",
+                "start": 86.945,
+                "end": 87.345,
+                "confidence": 0.9996623,
+                "speaker": 0,
+                "speaker_confidence": 0.69560647,
+                "punctuated_word": "studying"
+              },
+              {
+                "word": "electrical",
+                "start": 87.345,
+                "end": 87.825,
+                "confidence": 0.9996257,
+                "speaker": 0,
+                "speaker_confidence": 0.69560647,
+                "punctuated_word": "electrical"
+              },
+              {
+                "word": "engineering",
+                "start": 87.825,
+                "end": 88.305,
+                "confidence": 0.999926,
+                "speaker": 0,
+                "speaker_confidence": 0.69560647,
+                "punctuated_word": "engineering"
+              },
+              {
+                "word": "and",
+                "start": 88.305,
+                "end": 88.545,
+                "confidence": 0.9845154,
+                "speaker": 0,
+                "speaker_confidence": 0.69560647,
+                "punctuated_word": "and"
+              },
+              {
+                "word": "will",
+                "start": 88.545,
+                "end": 88.784996,
+                "confidence": 0.99735343,
+                "speaker": 0,
+                "speaker_confidence": 0.69560647,
+                "punctuated_word": "will"
+              },
+              {
+                "word": "graduate",
+                "start": 88.784996,
+                "end": 89.284996,
+                "confidence": 0.99776435,
+                "speaker": 0,
+                "speaker_confidence": 0.69560647,
+                "punctuated_word": "graduate"
+              },
+              {
+                "word": "in",
+                "start": 89.345,
+                "end": 89.825,
+                "confidence": 0.98139566,
+                "speaker": 0,
+                "speaker_confidence": 0.69560647,
+                "punctuated_word": "in"
+              },
+              {
+                "word": "2024",
+                "start": 89.825,
+                "end": 90.99,
+                "confidence": 0.96126336,
+                "speaker": 0,
+                "speaker_confidence": 0.59060425,
+                "punctuated_word": "2024."
+              },
+              {
+                "word": "what",
+                "start": 91.31,
+                "end": 91.47,
+                "confidence": 0.9969446,
+                "speaker": 0,
+                "speaker_confidence": 0.5381031,
+                "punctuated_word": "What"
+              },
+              {
+                "word": "made",
+                "start": 91.47,
+                "end": 91.71,
+                "confidence": 0.9988851,
+                "speaker": 0,
+                "speaker_confidence": 0.5381031,
+                "punctuated_word": "made"
+              },
+              {
+                "word": "you",
+                "start": 91.71,
+                "end": 91.95,
+                "confidence": 0.9997303,
+                "speaker": 0,
+                "speaker_confidence": 0.5381031,
+                "punctuated_word": "you"
+              },
+              {
+                "word": "explore",
+                "start": 91.95,
+                "end": 92.35,
+                "confidence": 0.99813986,
+                "speaker": 0,
+                "speaker_confidence": 0.5381031,
+                "punctuated_word": "explore"
+              },
+              {
+                "word": "cryo",
+                "start": 92.35,
+                "end": 92.85,
+                "confidence": 0.8916953,
+                "speaker": 0,
+                "speaker_confidence": 0.5381031,
+                "punctuated_word": "cryo?"
+              },
+              {
+                "word": "is",
+                "start": 92.99,
+                "end": 93.229996,
+                "confidence": 0.9980915,
+                "speaker": 0,
+                "speaker_confidence": 0.45275575,
+                "punctuated_word": "Is"
+              },
+              {
+                "word": "there",
+                "start": 93.229996,
+                "end": 93.39,
+                "confidence": 0.9999368,
+                "speaker": 0,
+                "speaker_confidence": 0.45275575,
+                "punctuated_word": "there"
+              },
+              {
+                "word": "a",
+                "start": 93.39,
+                "end": 93.549995,
+                "confidence": 0.99965465,
+                "speaker": 0,
+                "speaker_confidence": 0.45275575,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "particular",
+                "start": 93.549995,
+                "end": 94.03,
+                "confidence": 0.9999211,
+                "speaker": 0,
+                "speaker_confidence": 0.45275575,
+                "punctuated_word": "particular"
+              },
+              {
+                "word": "goal",
+                "start": 94.03,
+                "end": 94.27,
+                "confidence": 0.99971133,
+                "speaker": 0,
+                "speaker_confidence": 0.45275575,
+                "punctuated_word": "goal"
+              },
+              {
+                "word": "or",
+                "start": 94.27,
+                "end": 94.509995,
+                "confidence": 0.99822694,
+                "speaker": 0,
+                "speaker_confidence": 0.45275575,
+                "punctuated_word": "or"
+              },
+              {
+                "word": "challenge",
+                "start": 94.509995,
+                "end": 95.009995,
+                "confidence": 0.82873154,
+                "speaker": 0,
+                "speaker_confidence": 0.45275575,
+                "punctuated_word": "challenge"
+              },
+              {
+                "word": "got",
+                "start": 97.07,
+                "end": 97.31,
+                "confidence": 0.77270854,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "Got"
+              },
+              {
+                "word": "it",
+                "start": 97.31,
+                "end": 97.79,
+                "confidence": 0.82724047,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "it,"
+              },
+              {
+                "word": "ashish",
+                "start": 97.79,
+                "end": 98.29,
+                "confidence": 0.79780895,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "Ashish."
+              },
+              {
+                "word": "so",
+                "start": 98.43,
+                "end": 98.93,
+                "confidence": 0.97083855,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "So"
+              },
+              {
+                "word": "you're",
+                "start": 98.99,
+                "end": 99.229996,
+                "confidence": 0.992885,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "you're"
+              },
+              {
+                "word": "currently",
+                "start": 99.229996,
+                "end": 99.63,
+                "confidence": 0.9992499,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "currently"
+              },
+              {
+                "word": "studying",
+                "start": 99.63,
+                "end": 100.03,
+                "confidence": 0.9976259,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "studying"
+              },
+              {
+                "word": "electrical",
+                "start": 100.03,
+                "end": 100.509995,
+                "confidence": 0.99928826,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "electrical"
+              },
+              {
+                "word": "engineering",
+                "start": 100.509995,
+                "end": 100.909996,
+                "confidence": 0.9999316,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "engineering"
+              },
+              {
+                "word": "and",
+                "start": 100.909996,
+                "end": 101.149994,
+                "confidence": 0.9936399,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "and"
+              },
+              {
+                "word": "will",
+                "start": 101.149994,
+                "end": 101.31,
+                "confidence": 0.99926335,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "will"
+              },
+              {
+                "word": "graduate",
+                "start": 101.31,
+                "end": 101.79,
+                "confidence": 0.99995196,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "graduate"
+              },
+              {
+                "word": "in",
+                "start": 101.79,
+                "end": 101.95,
+                "confidence": 0.9995034,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "in"
+              },
+              {
+                "word": "2024",
+                "start": 101.95,
+                "end": 102.83,
+                "confidence": 0.99835443,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "2024."
+              },
+              {
+                "word": "that's",
+                "start": 102.83,
+                "end": 103.07,
+                "confidence": 0.9998827,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "That's"
+              },
+              {
+                "word": "a",
+                "start": 103.07,
+                "end": 103.149994,
+                "confidence": 0.9996855,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "solid",
+                "start": 103.149994,
+                "end": 103.47,
+                "confidence": 0.9999684,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "solid"
+              },
+              {
+                "word": "background",
+                "start": 103.47,
+                "end": 103.97,
+                "confidence": 0.99993235,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "background."
+              },
+              {
+                "word": "what",
+                "start": 104.195,
+                "end": 104.435,
+                "confidence": 0.99849,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "What"
+              },
+              {
+                "word": "made",
+                "start": 104.435,
+                "end": 104.595,
+                "confidence": 0.99959534,
+                "speaker": 0,
+                "speaker_confidence": 0.8455004,
+                "punctuated_word": "made"
+              },
+              {
+                "word": "you",
+                "start": 104.595,
+                "end": 104.755,
+                "confidence": 0.9997969,
+                "speaker": 0,
+                "speaker_confidence": 0.56767327,
+                "punctuated_word": "you"
+              },
+              {
+                "word": "explore",
+                "start": 104.755,
+                "end": 105.255,
+                "confidence": 0.998374,
+                "speaker": 0,
+                "speaker_confidence": 0.56767327,
+                "punctuated_word": "explore"
+              },
+              {
+                "word": "cryo",
+                "start": 105.314995,
+                "end": 105.814995,
+                "confidence": 0.77021766,
+                "speaker": 0,
+                "speaker_confidence": 0.56767327,
+                "punctuated_word": "cryo?"
+              },
+              {
+                "word": "is",
+                "start": 105.954994,
+                "end": 106.115,
+                "confidence": 0.99955684,
+                "speaker": 0,
+                "speaker_confidence": 0.56767327,
+                "punctuated_word": "Is"
+              },
+              {
+                "word": "there",
+                "start": 106.115,
+                "end": 106.274994,
+                "confidence": 0.9998864,
+                "speaker": 0,
+                "speaker_confidence": 0.56767327,
+                "punctuated_word": "there"
+              },
+              {
+                "word": "a",
+                "start": 106.274994,
+                "end": 106.354996,
+                "confidence": 0.9995402,
+                "speaker": 0,
+                "speaker_confidence": 0.5498273,
+                "punctuated_word": "a"
+              },
+              {
+                "word": "particular",
+                "start": 106.354996,
+                "end": 106.854996,
+                "confidence": 0.9998759,
+                "speaker": 0,
+                "speaker_confidence": 0.5498273,
+                "punctuated_word": "particular"
+              },
+              {
+                "word": "goal",
+                "start": 106.915,
+                "end": 107.235,
+                "confidence": 0.9996321,
+                "speaker": 0,
+                "speaker_confidence": 0.5498273,
+                "punctuated_word": "goal"
+              },
+              {
+                "word": "or",
+                "start": 107.235,
+                "end": 107.395,
+                "confidence": 0.9993911,
+                "speaker": 0,
+                "speaker_confidence": 0.5498273,
+                "punctuated_word": "or"
+              },
+              {
+                "word": "challenge",
+                "start": 107.395,
+                "end": 107.895,
+                "confidence": 0.9917365,
+                "speaker": 0,
+                "speaker_confidence": 0.5498273,
+                "punctuated_word": "challenge"
+              },
+              {
+                "word": "on",
+                "start": 108.354996,
+                "end": 108.515,
+                "confidence": 0.9994012,
+                "speaker": 0,
+                "speaker_confidence": 0.5498273,
+                "punctuated_word": "on"
+              },
+              {
+                "word": "your",
+                "start": 108.515,
+                "end": 108.674995,
+                "confidence": 0.9999107,
+                "speaker": 0,
+                "speaker_confidence": 0.6192458,
+                "punctuated_word": "your"
+              },
+              {
+                "word": "mind",
+                "start": 108.674995,
+                "end": 108.994995,
+                "confidence": 0.99982697,
+                "speaker": 0,
+                "speaker_confidence": 0.6192458,
+                "punctuated_word": "mind"
+              },
+              {
+                "word": "regarding",
+                "start": 108.994995,
+                "end": 109.475,
+                "confidence": 0.9995291,
+                "speaker": 0,
+                "speaker_confidence": 0.6192458,
+                "punctuated_word": "regarding"
+              },
+              {
+                "word": "your",
+                "start": 109.475,
+                "end": 109.634995,
+                "confidence": 0.99910885,
+                "speaker": 0,
+                "speaker_confidence": 0.6192458,
+                "punctuated_word": "your"
+              },
+              {
+                "word": "career",
+                "start": 109.634995,
+                "end": 109.954994,
+                "confidence": 0.99763584,
+                "speaker": 0,
+                "speaker_confidence": 0.6192458,
+                "punctuated_word": "career"
+              },
+              {
+                "word": "in",
+                "start": 109.954994,
+                "end": 110.115,
+                "confidence": 0.99167305,
+                "speaker": 0,
+                "speaker_confidence": 0.6192458,
+                "punctuated_word": "in"
+              },
+              {
+                "word": "tech",
+                "start": 110.115,
+                "end": 110.615,
+                "confidence": 0.9984156,
+                "speaker": 0,
+                "speaker_confidence": 0.6192458,
+                "punctuated_word": "tech?"
+              },
+              {
+                "word": "yes",
+                "start": 111.314995,
+                "end": 111.814995,
+                "confidence": 0.9990403,
+                "speaker": 0,
+                "speaker_confidence": 0.014956951,
+                "punctuated_word": "Yes."
+              },
+              {
+                "word": "language",
+                "start": 123.729996,
+                "end": 124.229996,
+                "confidence": 0.71957487,
+                "speaker": 0,
+                "speaker_confidence": 0.2263462,
+                "punctuated_word": "Language"
+              },
+              {
+                "word": "project",
+                "start": 150.06,
+                "end": 150.56,
+                "confidence": 0.39713204,
+                "speaker": 0,
+                "speaker_confidence": 0.6592476,
+                "punctuated_word": "project"
+              },
+              {
+                "word": "coding",
+                "start": 151.82,
+                "end": 152.32,
+                "confidence": 0.34001562,
+                "speaker": 0,
+                "speaker_confidence": 0.6592476,
+                "punctuated_word": "coding"
+              },
+              {
+                "word": "high",
+                "start": 152.86,
+                "end": 153.36,
+                "confidence": 0.47089356,
+                "speaker": 0,
+                "speaker_confidence": 0.6592476,
+                "punctuated_word": "high."
+              },
+              {
+                "word": "no",
+                "start": 154.155,
+                "end": 154.655,
+                "confidence": 0.9926444,
+                "speaker": 1,
+                "speaker_confidence": 0.48125815,
+                "punctuated_word": "No."
+              },
+              {
+                "word": "yes",
+                "start": 191.205,
+                "end": 191.705,
+                "confidence": 0.93633187,
+                "speaker": 0,
+                "speaker_confidence": 0.0,
+                "punctuated_word": "Yes."
+              },
+              {
+                "word": "development",
+                "start": 216.715,
+                "end": 217.215,
+                "confidence": 0.5481894,
+                "speaker": 0,
+                "speaker_confidence": 0.73817575,
+                "punctuated_word": "Development."
+              },
+              {
+                "word": "qa",
+                "start": 217.595,
+                "end": 217.915,
+                "confidence": 0.9748589,
+                "speaker": 0,
+                "speaker_confidence": 0.73817575,
+                "punctuated_word": "QA"
+              },
+              {
+                "word": "automation",
+                "start": 217.915,
+                "end": 218.415,
+                "confidence": 0.65575397,
+                "speaker": 0,
+                "speaker_confidence": 0.73817575,
+                "punctuated_word": "automation,"
+              },
+              {
+                "word": "our",
+                "start": 219.035,
+                "end": 219.275,
+                "confidence": 0.8537465,
+                "speaker": 0,
+                "speaker_confidence": 0.73817575,
+                "punctuated_word": "our"
+              },
+              {
+                "word": "data",
+                "start": 219.275,
+                "end": 219.675,
+                "confidence": 0.9947113,
+                "speaker": 0,
+                "speaker_confidence": 0.73817575,
+                "punctuated_word": "data"
+              },
+              {
+                "word": "analytics",
+                "start": 219.675,
+                "end": 220.175,
+                "confidence": 0.98685735,
+                "speaker": 0,
+                "speaker_confidence": 0.73817575,
+                "punctuated_word": "analytics"
+              },
+              {
+                "word": "program",
+                "start": 220.235,
+                "end": 220.735,
+                "confidence": 0.9600838,
+                "speaker": 0,
+                "speaker_confidence": 0.73817575,
+                "punctuated_word": "program"
+              },
+              {
+                "word": "development",
+                "start": 223.11499,
+                "end": 223.61499,
+                "confidence": 0.6828356,
+                "speaker": 0,
+                "speaker_confidence": 0.63443476,
+                "punctuated_word": "development"
+              },
+              {
+                "word": "program",
+                "start": 224.075,
+                "end": 224.575,
+                "confidence": 0.8894829,
+                "speaker": 0,
+                "speaker_confidence": 0.63443476,
+                "punctuated_word": "program."
+              },
+              {
+                "word": "yes",
+                "start": 230.01,
+                "end": 230.51,
+                "confidence": 0.9207102,
+                "speaker": 2,
+                "speaker_confidence": 0.45566034,
+                "punctuated_word": "Yes."
+              },
+              {
+                "word": "yes",
+                "start": 273.625,
+                "end": 274.125,
+                "confidence": 0.75304073,
+                "speaker": 1,
+                "speaker_confidence": 0.36193168,
+                "punctuated_word": "Yes."
+              },
+              {
+                "word": "yes",
+                "start": 290.55,
+                "end": 291.05,
+                "confidence": 0.85213447,
+                "speaker": 0,
+                "speaker_confidence": 0.01570344,
+                "punctuated_word": "Yes."
+              },
+              {
+                "word": "shandar",
+                "start": 294.38998,
+                "end": 294.88998,
+                "confidence": 0.6816068,
+                "speaker": 0,
+                "speaker_confidence": 0.31127042,
+                "punctuated_word": "Shandar."
+              },
+              {
+                "word": "yes",
+                "start": 308.56998,
+                "end": 309.06998,
+                "confidence": 0.84335995,
+                "speaker": 2,
+                "speaker_confidence": 0.340468,
+                "punctuated_word": "Yes."
+              },
+              {
+                "word": "hey",
+                "start": 332.265,
+                "end": 332.665,
+                "confidence": 0.95362777,
+                "speaker": 0,
+                "speaker_confidence": 0.50072515,
+                "punctuated_word": "Hey."
+              },
+              {
+                "word": "are",
+                "start": 332.665,
+                "end": 332.90503,
+                "confidence": 0.99834824,
+                "speaker": 0,
+                "speaker_confidence": 0.50072515,
+                "punctuated_word": "Are"
+              },
+              {
+                "word": "you",
+                "start": 332.90503,
+                "end": 333.14502,
+                "confidence": 0.99972504,
+                "speaker": 0,
+                "speaker_confidence": 0.50072515,
+                "punctuated_word": "you"
+              },
+              {
+                "word": "still",
+                "start": 333.14502,
+                "end": 333.385,
+                "confidence": 0.9990582,
+                "speaker": 0,
+                "speaker_confidence": 0.50072515,
+                "punctuated_word": "still"
+              },
+              {
+                "word": "there",
+                "start": 333.385,
+                "end": 333.885,
+                "confidence": 0.99526674,
+                "speaker": 0,
+                "speaker_confidence": 0.50072515,
+                "punctuated_word": "there?"
+              }
+            ],
+            "paragraphs": {
+              "transcript": "\nSpeaker 0: Hello? Hello?\n\nSpeaker 1: Hello?\n\nSpeaker 0: Hello. Am I speaking with Ashish? This is Angelie from Crio, your program adviser. I noticed you wanted to explore more about Crio through LinkedIn. So I'm here to guide you on your learning journey.\n\nDo you have about five minutes right now?\n\nSpeaker 1: Yes.\n\nSpeaker 0: Great. So before I tell you how Crio enables its learners to build the kind of projects that a developer earning 20 to 25 LPA does on a daily basis, I'd love to understand your profile a little better. Would that be okay? I'll\n\nSpeaker 1: I'll learn to the project, oil\n\nSpeaker 2: and gas agency in foreign.\n\nSpeaker 1: Hello?\n\nSpeaker 0: Got it. It sounds like you have some experience with projects. Just to clarify, are you currently working, studying, or in between roles right now?\n\nSpeaker 2: Studying yesterday. Electrical engineering pass out. Batch twenty twenty. 24 pass out batch.\n\nSpeaker 0: Thanks for sharing.\n\nSpeaker 2: Hello?\n\nSpeaker 0: Thanks for sharing.\n\nSpeaker 2: Yeah. Thanks for sharing.\n\nSpeaker 0: Got it. Ashish. So you're currently studying electrical engineering and Yes. Got it. Ashish.\n\nSo you're currently studying electrical engineering and will graduate in 2024. What made you explore cryo? Is there a particular goal or challenge Got it, Ashish. So you're currently studying electrical engineering and will graduate in 2024. That's a solid background.\n\nWhat made you explore cryo? Is there a particular goal or challenge on your mind regarding your career in tech? Yes. Language project coding high.\n\nSpeaker 1: No.\n\nSpeaker 0: Yes. Development. QA automation, our data analytics program development program.\n\nSpeaker 2: Yes.\n\nSpeaker 1: Yes.\n\nSpeaker 0: Yes. Shandar.\n\nSpeaker 2: Yes.\n\nSpeaker 0: Hey. Are you still there?",
+              "paragraphs": [
+                {
+                  "sentences": [
+                    {
+                      "text": "Hello?",
+                      "start": 0.08,
+                      "end": 0.58
+                    },
+                    {
+                      "text": "Hello?",
+                      "start": 0.64,
+                      "end": 1.14
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 2,
+                  "start": 0.08,
+                  "end": 1.14
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Hello?",
+                      "start": 2.0,
+                      "end": 2.48
+                    }
+                  ],
+                  "speaker": 1,
+                  "num_words": 1,
+                  "start": 2.0,
+                  "end": 2.48
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Hello.",
+                      "start": 2.48,
+                      "end": 2.8
+                    },
+                    {
+                      "text": "Am I speaking with Ashish?",
+                      "start": 2.8,
+                      "end": 4.08
+                    },
+                    {
+                      "text": "This is Angelie from Crio, your program adviser.",
+                      "start": 4.08,
+                      "end": 6.5
+                    },
+                    {
+                      "text": "I noticed you wanted to explore more about Crio through LinkedIn.",
+                      "start": 6.96,
+                      "end": 10.58
+                    },
+                    {
+                      "text": "So I'm here to guide you on your learning journey.",
+                      "start": 10.96,
+                      "end": 13.139999
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 35,
+                  "start": 2.48,
+                  "end": 13.139999
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Do you have about five minutes right now?",
+                      "start": 13.36,
+                      "end": 15.285
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 8,
+                  "start": 13.36,
+                  "end": 15.285
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Yes.",
+                      "start": 16.485,
+                      "end": 16.985
+                    }
+                  ],
+                  "speaker": 1,
+                  "num_words": 1,
+                  "start": 16.485,
+                  "end": 16.985
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Great.",
+                      "start": 18.404999,
+                      "end": 18.904999
+                    },
+                    {
+                      "text": "So before I tell you how Crio enables its learners to build the kind of projects that a developer earning 20 to 25 LPA does on a daily basis, I'd love to understand your profile a little better.",
+                      "start": 18.965,
+                      "end": 29.765
+                    },
+                    {
+                      "text": "Would that be okay?",
+                      "start": 29.765,
+                      "end": 30.904999
+                    },
+                    {
+                      "text": "I'll",
+                      "start": 31.11,
+                      "end": 31.61
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 44,
+                  "start": 18.404999,
+                  "end": 31.61
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "I'll learn to the project, oil",
+                      "start": 38.15,
+                      "end": 40.95
+                    }
+                  ],
+                  "speaker": 1,
+                  "num_words": 6,
+                  "start": 38.15,
+                  "end": 40.95
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "and gas agency in foreign.",
+                      "start": 40.95,
+                      "end": 44.09
+                    }
+                  ],
+                  "speaker": 2,
+                  "num_words": 5,
+                  "start": 40.95,
+                  "end": 44.09
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Hello?",
+                      "start": 48.405,
+                      "end": 48.905
+                    }
+                  ],
+                  "speaker": 1,
+                  "num_words": 1,
+                  "start": 48.405,
+                  "end": 48.905
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Got it.",
+                      "start": 50.964996,
+                      "end": 51.524998
+                    },
+                    {
+                      "text": "It sounds like you have some experience with projects.",
+                      "start": 51.524998,
+                      "end": 53.945
+                    },
+                    {
+                      "text": "Just to clarify, are you currently working, studying, or in between roles right now?",
+                      "start": 54.245,
+                      "end": 59.625
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 25,
+                  "start": 50.964996,
+                  "end": 59.625
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Studying yesterday.",
+                      "start": 60.004997,
+                      "end": 60.905
+                    },
+                    {
+                      "text": "Electrical engineering pass out.",
+                      "start": 63.449997,
+                      "end": 65.31
+                    },
+                    {
+                      "text": "Batch twenty twenty.",
+                      "start": 66.49,
+                      "end": 67.63
+                    },
+                    {
+                      "text": "24 pass out batch.",
+                      "start": 68.09,
+                      "end": 69.71
+                    }
+                  ],
+                  "speaker": 2,
+                  "num_words": 13,
+                  "start": 60.004997,
+                  "end": 69.71
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Thanks for sharing.",
+                      "start": 69.77,
+                      "end": 70.75
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 3,
+                  "start": 69.77,
+                  "end": 70.75
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Hello?",
+                      "start": 72.97,
+                      "end": 73.47
+                    }
+                  ],
+                  "speaker": 2,
+                  "num_words": 1,
+                  "start": 72.97,
+                  "end": 73.47
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Thanks for sharing.",
+                      "start": 73.85,
+                      "end": 74.909996
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 3,
+                  "start": 73.85,
+                  "end": 74.909996
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Yeah.",
+                      "start": 75.745,
+                      "end": 75.985
+                    },
+                    {
+                      "text": "Thanks for sharing.",
+                      "start": 75.985,
+                      "end": 77.045
+                    }
+                  ],
+                  "speaker": 2,
+                  "num_words": 4,
+                  "start": 75.745,
+                  "end": 77.045
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Got it.",
+                      "start": 79.025,
+                      "end": 79.665
+                    },
+                    {
+                      "text": "Ashish.",
+                      "start": 79.665,
+                      "end": 80.165
+                    },
+                    {
+                      "text": "So you're currently studying electrical engineering and Yes.",
+                      "start": 80.385,
+                      "end": 84.945
+                    },
+                    {
+                      "text": "Got it.",
+                      "start": 84.945,
+                      "end": 85.265
+                    },
+                    {
+                      "text": "Ashish.",
+                      "start": 85.265,
+                      "end": 85.765
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 14,
+                  "start": 79.025,
+                  "end": 85.765
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "So you're currently studying electrical engineering and will graduate in 2024.",
+                      "start": 85.985,
+                      "end": 90.99
+                    },
+                    {
+                      "text": "What made you explore cryo?",
+                      "start": 91.31,
+                      "end": 92.85
+                    },
+                    {
+                      "text": "Is there a particular goal or challenge Got it, Ashish.",
+                      "start": 92.99,
+                      "end": 98.29
+                    },
+                    {
+                      "text": "So you're currently studying electrical engineering and will graduate in 2024.",
+                      "start": 98.43,
+                      "end": 102.83
+                    },
+                    {
+                      "text": "That's a solid background.",
+                      "start": 102.83,
+                      "end": 103.97
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 41,
+                  "start": 85.985,
+                  "end": 103.97
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "What made you explore cryo?",
+                      "start": 104.195,
+                      "end": 105.814995
+                    },
+                    {
+                      "text": "Is there a particular goal or challenge on your mind regarding your career in tech?",
+                      "start": 105.954994,
+                      "end": 110.615
+                    },
+                    {
+                      "text": "Yes.",
+                      "start": 111.314995,
+                      "end": 111.814995
+                    },
+                    {
+                      "text": "Language project coding high.",
+                      "start": 123.729996,
+                      "end": 153.36
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 25,
+                  "start": 104.195,
+                  "end": 153.36
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "No.",
+                      "start": 154.155,
+                      "end": 154.655
+                    }
+                  ],
+                  "speaker": 1,
+                  "num_words": 1,
+                  "start": 154.155,
+                  "end": 154.655
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Yes.",
+                      "start": 191.205,
+                      "end": 191.705
+                    },
+                    {
+                      "text": "Development.",
+                      "start": 216.715,
+                      "end": 217.215
+                    },
+                    {
+                      "text": "QA automation, our data analytics program development program.",
+                      "start": 217.595,
+                      "end": 224.575
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 10,
+                  "start": 191.205,
+                  "end": 224.575
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Yes.",
+                      "start": 230.01,
+                      "end": 230.51
+                    }
+                  ],
+                  "speaker": 2,
+                  "num_words": 1,
+                  "start": 230.01,
+                  "end": 230.51
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Yes.",
+                      "start": 273.625,
+                      "end": 274.125
+                    }
+                  ],
+                  "speaker": 1,
+                  "num_words": 1,
+                  "start": 273.625,
+                  "end": 274.125
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Yes.",
+                      "start": 290.55,
+                      "end": 291.05
+                    },
+                    {
+                      "text": "Shandar.",
+                      "start": 294.38998,
+                      "end": 294.88998
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 2,
+                  "start": 290.55,
+                  "end": 294.88998
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Yes.",
+                      "start": 308.56998,
+                      "end": 309.06998
+                    }
+                  ],
+                  "speaker": 2,
+                  "num_words": 1,
+                  "start": 308.56998,
+                  "end": 309.06998
+                },
+                {
+                  "sentences": [
+                    {
+                      "text": "Hey.",
+                      "start": 332.265,
+                      "end": 332.665
+                    },
+                    {
+                      "text": "Are you still there?",
+                      "start": 332.665,
+                      "end": 333.885
+                    }
+                  ],
+                  "speaker": 0,
+                  "num_words": 5,
+                  "start": 332.265,
+                  "end": 333.885
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "utterances": [
+      {
+        "start": 0.08,
+        "end": 1.14,
+        "confidence": 0.9722868,
+        "channel": 0,
+        "transcript": "Hello? Hello?",
+        "words": [
+          {
+            "word": "hello",
+            "start": 0.08,
+            "end": 0.58,
+            "confidence": 0.9634012,
+            "speaker": 0,
+            "speaker_confidence": 0.21625668,
+            "punctuated_word": "Hello?"
+          },
+          {
+            "word": "hello",
+            "start": 0.64,
+            "end": 1.14,
+            "confidence": 0.98117244,
+            "speaker": 0,
+            "speaker_confidence": 0.21625668,
+            "punctuated_word": "Hello?"
+          }
+        ],
+        "speaker": 0,
+        "id": "40e5cf42-e657-46e3-8e3a-150b959f4a0d"
+      },
+      {
+        "start": 2.0,
+        "end": 6.5,
+        "confidence": 0.94009113,
+        "channel": 0,
+        "transcript": "Hello? Hello. Am I speaking with Ashish? This is Angelie from Crio, your program adviser.",
+        "words": [
+          {
+            "word": "hello",
+            "start": 2.0,
+            "end": 2.48,
+            "confidence": 0.939813,
+            "speaker": 1,
+            "speaker_confidence": 0.47469783,
+            "punctuated_word": "Hello?"
+          },
+          {
+            "word": "hello",
+            "start": 2.48,
+            "end": 2.8,
+            "confidence": 0.9220856,
+            "speaker": 0,
+            "speaker_confidence": 0.57101274,
+            "punctuated_word": "Hello."
+          },
+          {
+            "word": "am",
+            "start": 2.8,
+            "end": 2.96,
+            "confidence": 0.99883085,
+            "speaker": 0,
+            "speaker_confidence": 0.57101274,
+            "punctuated_word": "Am"
+          },
+          {
+            "word": "i",
+            "start": 2.96,
+            "end": 3.12,
+            "confidence": 0.99996305,
+            "speaker": 0,
+            "speaker_confidence": 0.57101274,
+            "punctuated_word": "I"
+          },
+          {
+            "word": "speaking",
+            "start": 3.12,
+            "end": 3.36,
+            "confidence": 0.9999671,
+            "speaker": 0,
+            "speaker_confidence": 0.57101274,
+            "punctuated_word": "speaking"
+          },
+          {
+            "word": "with",
+            "start": 3.36,
+            "end": 3.6,
+            "confidence": 0.9998381,
+            "speaker": 0,
+            "speaker_confidence": 0.57101274,
+            "punctuated_word": "with"
+          },
+          {
+            "word": "ashish",
+            "start": 3.6,
+            "end": 4.08,
+            "confidence": 0.90966564,
+            "speaker": 0,
+            "speaker_confidence": 0.57101274,
+            "punctuated_word": "Ashish?"
+          },
+          {
+            "word": "this",
+            "start": 4.08,
+            "end": 4.16,
+            "confidence": 0.99931777,
+            "speaker": 0,
+            "speaker_confidence": 0.69568545,
+            "punctuated_word": "This"
+          },
+          {
+            "word": "is",
+            "start": 4.16,
+            "end": 4.3199997,
+            "confidence": 0.99989855,
+            "speaker": 0,
+            "speaker_confidence": 0.69568545,
+            "punctuated_word": "is"
+          },
+          {
+            "word": "angelie",
+            "start": 4.3199997,
+            "end": 4.72,
+            "confidence": 0.80853117,
+            "speaker": 0,
+            "speaker_confidence": 0.69568545,
+            "punctuated_word": "Angelie"
+          },
+          {
+            "word": "from",
+            "start": 4.72,
+            "end": 4.96,
+            "confidence": 0.9992106,
+            "speaker": 0,
+            "speaker_confidence": 0.69568545,
+            "punctuated_word": "from"
+          },
+          {
+            "word": "crio",
+            "start": 4.96,
+            "end": 5.3599997,
+            "confidence": 0.56968784,
+            "speaker": 0,
+            "speaker_confidence": 0.69568545,
+            "punctuated_word": "Crio,"
+          },
+          {
+            "word": "your",
+            "start": 5.3599997,
+            "end": 5.6,
+            "confidence": 0.9996433,
+            "speaker": 0,
+            "speaker_confidence": 0.69568545,
+            "punctuated_word": "your"
+          },
+          {
+            "word": "program",
+            "start": 5.6,
+            "end": 6.0,
+            "confidence": 0.99992776,
+            "speaker": 0,
+            "speaker_confidence": 0.69568545,
+            "punctuated_word": "program"
+          },
+          {
+            "word": "adviser",
+            "start": 6.0,
+            "end": 6.5,
+            "confidence": 0.9549875,
+            "speaker": 0,
+            "speaker_confidence": 0.69568545,
+            "punctuated_word": "adviser."
+          }
+        ],
+        "speaker": 0,
+        "id": "94c2e62f-6b88-4495-b621-3d9e4ccde475"
+      },
+      {
+        "start": 6.96,
+        "end": 10.58,
+        "confidence": 0.9759638,
+        "channel": 0,
+        "transcript": "I noticed you wanted to explore more about Crio through LinkedIn.",
+        "words": [
+          {
+            "word": "i",
+            "start": 6.96,
+            "end": 7.2,
+            "confidence": 0.99737537,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "I"
+          },
+          {
+            "word": "noticed",
+            "start": 7.2,
+            "end": 7.52,
+            "confidence": 0.99630594,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "noticed"
+          },
+          {
+            "word": "you",
+            "start": 7.52,
+            "end": 7.68,
+            "confidence": 0.99956506,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "you"
+          },
+          {
+            "word": "wanted",
+            "start": 7.68,
+            "end": 8.0,
+            "confidence": 0.9997211,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "wanted"
+          },
+          {
+            "word": "to",
+            "start": 8.0,
+            "end": 8.16,
+            "confidence": 0.99981076,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "to"
+          },
+          {
+            "word": "explore",
+            "start": 8.16,
+            "end": 8.559999,
+            "confidence": 0.99982363,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "explore"
+          },
+          {
+            "word": "more",
+            "start": 8.559999,
+            "end": 8.8,
+            "confidence": 0.99991024,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "more"
+          },
+          {
+            "word": "about",
+            "start": 8.8,
+            "end": 9.2,
+            "confidence": 0.99995136,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "about"
+          },
+          {
+            "word": "crio",
+            "start": 9.2,
+            "end": 9.7,
+            "confidence": 0.9976452,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "Crio"
+          },
+          {
+            "word": "through",
+            "start": 9.76,
+            "end": 10.08,
+            "confidence": 0.99716383,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "through"
+          },
+          {
+            "word": "linkedin",
+            "start": 10.08,
+            "end": 10.58,
+            "confidence": 0.74832886,
+            "speaker": 0,
+            "speaker_confidence": 0.7931336,
+            "punctuated_word": "LinkedIn."
+          }
+        ],
+        "speaker": 0,
+        "id": "2341a1a2-77ac-42db-8f55-ca37091fe67b"
+      },
+      {
+        "start": 10.96,
+        "end": 15.285,
+        "confidence": 0.9995651,
+        "channel": 0,
+        "transcript": "So I'm here to guide you on your learning journey. Do you have about five minutes right now?",
+        "words": [
+          {
+            "word": "so",
+            "start": 10.96,
+            "end": 11.12,
+            "confidence": 0.99839884,
+            "speaker": 0,
+            "speaker_confidence": 0.79112315,
+            "punctuated_word": "So"
+          },
+          {
+            "word": "i'm",
+            "start": 11.12,
+            "end": 11.28,
+            "confidence": 0.99828964,
+            "speaker": 0,
+            "speaker_confidence": 0.79112315,
+            "punctuated_word": "I'm"
+          },
+          {
+            "word": "here",
+            "start": 11.28,
+            "end": 11.5199995,
+            "confidence": 0.9999114,
+            "speaker": 0,
+            "speaker_confidence": 0.79112315,
+            "punctuated_word": "here"
+          },
+          {
+            "word": "to",
+            "start": 11.5199995,
+            "end": 11.599999,
+            "confidence": 0.99971133,
+            "speaker": 0,
+            "speaker_confidence": 0.79112315,
+            "punctuated_word": "to"
+          },
+          {
+            "word": "guide",
+            "start": 11.599999,
+            "end": 11.84,
+            "confidence": 0.99991095,
+            "speaker": 0,
+            "speaker_confidence": 0.79112315,
+            "punctuated_word": "guide"
+          },
+          {
+            "word": "you",
+            "start": 11.84,
+            "end": 12.0,
+            "confidence": 0.9998211,
+            "speaker": 0,
+            "speaker_confidence": 0.79112315,
+            "punctuated_word": "you"
+          },
+          {
+            "word": "on",
+            "start": 12.0,
+            "end": 12.16,
+            "confidence": 0.9999219,
+            "speaker": 0,
+            "speaker_confidence": 0.79112315,
+            "punctuated_word": "on"
+          },
+          {
+            "word": "your",
+            "start": 12.16,
+            "end": 12.32,
+            "confidence": 0.999918,
+            "speaker": 0,
+            "speaker_confidence": 0.79112315,
+            "punctuated_word": "your"
+          },
+          {
+            "word": "learning",
+            "start": 12.32,
+            "end": 12.639999,
+            "confidence": 0.99931693,
+            "speaker": 0,
+            "speaker_confidence": 0.79112315,
+            "punctuated_word": "learning"
+          },
+          {
+            "word": "journey",
+            "start": 12.639999,
+            "end": 13.139999,
+            "confidence": 0.99987006,
+            "speaker": 0,
+            "speaker_confidence": 0.79112315,
+            "punctuated_word": "journey."
+          },
+          {
+            "word": "do",
+            "start": 13.36,
+            "end": 13.5199995,
+            "confidence": 0.9996006,
+            "speaker": 0,
+            "speaker_confidence": 0.5952624,
+            "punctuated_word": "Do"
+          },
+          {
+            "word": "you",
+            "start": 13.5199995,
+            "end": 13.679999,
+            "confidence": 0.99992704,
+            "speaker": 0,
+            "speaker_confidence": 0.5952624,
+            "punctuated_word": "you"
+          },
+          {
+            "word": "have",
+            "start": 13.679999,
+            "end": 13.92,
+            "confidence": 0.9999745,
+            "speaker": 0,
+            "speaker_confidence": 0.5952624,
+            "punctuated_word": "have"
+          },
+          {
+            "word": "about",
+            "start": 13.92,
+            "end": 14.16,
+            "confidence": 0.99823844,
+            "speaker": 0,
+            "speaker_confidence": 0.5952624,
+            "punctuated_word": "about"
+          },
+          {
+            "word": "five",
+            "start": 14.16,
+            "end": 14.32,
+            "confidence": 0.9997671,
+            "speaker": 0,
+            "speaker_confidence": 0.5952624,
+            "punctuated_word": "five"
+          },
+          {
+            "word": "minutes",
+            "start": 14.32,
+            "end": 14.639999,
+            "confidence": 0.9999558,
+            "speaker": 0,
+            "speaker_confidence": 0.5952624,
+            "punctuated_word": "minutes"
+          },
+          {
+            "word": "right",
+            "start": 14.639999,
+            "end": 14.88,
+            "confidence": 0.99969923,
+            "speaker": 0,
+            "speaker_confidence": 0.5952624,
+            "punctuated_word": "right"
+          },
+          {
+            "word": "now",
+            "start": 14.88,
+            "end": 15.285,
+            "confidence": 0.99993855,
+            "speaker": 0,
+            "speaker_confidence": 0.5952624,
+            "punctuated_word": "now?"
+          }
+        ],
+        "speaker": 0,
+        "id": "74a46412-f278-471b-ba50-61f4ddf80dc4"
+      },
+      {
+        "start": 16.485,
+        "end": 16.985,
+        "confidence": 0.9997598,
+        "channel": 0,
+        "transcript": "Yes.",
+        "words": [
+          {
+            "word": "yes",
+            "start": 16.485,
+            "end": 16.985,
+            "confidence": 0.9997598,
+            "speaker": 1,
+            "speaker_confidence": 0.21086001,
+            "punctuated_word": "Yes."
+          }
+        ],
+        "speaker": 1,
+        "id": "a1c07aca-b3c9-495e-aea7-08ff989bd0b4"
+      },
+      {
+        "start": 18.404999,
+        "end": 31.61,
+        "confidence": 0.97833973,
+        "channel": 0,
+        "transcript": "Great. So before I tell you how Crio enables its learners to build the kind of projects that a developer earning 20 to 25 LPA does on a daily basis, I'd love to understand your profile a little better. Would that be okay? I'll",
+        "words": [
+          {
+            "word": "great",
+            "start": 18.404999,
+            "end": 18.904999,
+            "confidence": 0.99845445,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "Great."
+          },
+          {
+            "word": "so",
+            "start": 18.965,
+            "end": 19.205,
+            "confidence": 0.99934596,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "So"
+          },
+          {
+            "word": "before",
+            "start": 19.205,
+            "end": 19.445,
+            "confidence": 0.99957865,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "before"
+          },
+          {
+            "word": "i",
+            "start": 19.445,
+            "end": 19.525,
+            "confidence": 0.9999604,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "I"
+          },
+          {
+            "word": "tell",
+            "start": 19.525,
+            "end": 19.685,
+            "confidence": 0.9999125,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "tell"
+          },
+          {
+            "word": "you",
+            "start": 19.685,
+            "end": 19.845,
+            "confidence": 0.9999218,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "you"
+          },
+          {
+            "word": "how",
+            "start": 19.845,
+            "end": 20.085,
+            "confidence": 0.998998,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "how"
+          },
+          {
+            "word": "crio",
+            "start": 20.085,
+            "end": 20.404999,
+            "confidence": 0.6075635,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "Crio"
+          },
+          {
+            "word": "enables",
+            "start": 20.404999,
+            "end": 20.805,
+            "confidence": 0.97510445,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "enables"
+          },
+          {
+            "word": "its",
+            "start": 20.805,
+            "end": 21.045,
+            "confidence": 0.99711835,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "its"
+          },
+          {
+            "word": "learners",
+            "start": 21.045,
+            "end": 21.365,
+            "confidence": 0.9956255,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "learners"
+          },
+          {
+            "word": "to",
+            "start": 21.365,
+            "end": 21.445,
+            "confidence": 0.99988186,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "to"
+          },
+          {
+            "word": "build",
+            "start": 21.445,
+            "end": 21.685,
+            "confidence": 0.9995598,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "build"
+          },
+          {
+            "word": "the",
+            "start": 21.685,
+            "end": 21.765,
+            "confidence": 0.9816523,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "the"
+          },
+          {
+            "word": "kind",
+            "start": 21.765,
+            "end": 22.005,
+            "confidence": 0.99459404,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "kind"
+          },
+          {
+            "word": "of",
+            "start": 22.005,
+            "end": 22.164999,
+            "confidence": 0.9998301,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "of"
+          },
+          {
+            "word": "projects",
+            "start": 22.164999,
+            "end": 22.485,
+            "confidence": 0.99613744,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "projects"
+          },
+          {
+            "word": "that",
+            "start": 22.485,
+            "end": 22.645,
+            "confidence": 0.99937916,
+            "speaker": 0,
+            "speaker_confidence": 0.7963064,
+            "punctuated_word": "that"
+          },
+          {
+            "word": "a",
+            "start": 22.645,
+            "end": 22.805,
+            "confidence": 0.9662823,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "a"
+          },
+          {
+            "word": "developer",
+            "start": 22.805,
+            "end": 23.285,
+            "confidence": 0.99983704,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "developer"
+          },
+          {
+            "word": "earning",
+            "start": 23.285,
+            "end": 23.605,
+            "confidence": 0.9980317,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "earning"
+          },
+          {
+            "word": "20",
+            "start": 23.605,
+            "end": 24.005001,
+            "confidence": 0.99854577,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "20"
+          },
+          {
+            "word": "to",
+            "start": 24.005001,
+            "end": 24.165,
+            "confidence": 0.99920636,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "to"
+          },
+          {
+            "word": "25",
+            "start": 24.165,
+            "end": 24.884998,
+            "confidence": 0.999777,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "25"
+          },
+          {
+            "word": "lpa",
+            "start": 24.884998,
+            "end": 25.365,
+            "confidence": 0.98671377,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "LPA"
+          },
+          {
+            "word": "does",
+            "start": 25.365,
+            "end": 25.685,
+            "confidence": 0.9984043,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "does"
+          },
+          {
+            "word": "on",
+            "start": 25.685,
+            "end": 25.845,
+            "confidence": 0.99918574,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "on"
+          },
+          {
+            "word": "a",
+            "start": 25.845,
+            "end": 25.925,
+            "confidence": 0.99980694,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "a"
+          },
+          {
+            "word": "daily",
+            "start": 25.925,
+            "end": 26.325,
+            "confidence": 0.9999653,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "daily"
+          },
+          {
+            "word": "basis",
+            "start": 26.325,
+            "end": 26.825,
+            "confidence": 0.96134317,
+            "speaker": 0,
+            "speaker_confidence": 0.7129791,
+            "punctuated_word": "basis,"
+          },
+          {
+            "word": "i'd",
+            "start": 27.125,
+            "end": 27.365,
+            "confidence": 0.999511,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "I'd"
+          },
+          {
+            "word": "love",
+            "start": 27.365,
+            "end": 27.605,
+            "confidence": 0.9996233,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "love"
+          },
+          {
+            "word": "to",
+            "start": 27.605,
+            "end": 27.765,
+            "confidence": 0.9971456,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "to"
+          },
+          {
+            "word": "understand",
+            "start": 27.765,
+            "end": 28.244999,
+            "confidence": 0.99979705,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "understand"
+          },
+          {
+            "word": "your",
+            "start": 28.244999,
+            "end": 28.485,
+            "confidence": 0.999718,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "your"
+          },
+          {
+            "word": "profile",
+            "start": 28.485,
+            "end": 28.884998,
+            "confidence": 0.999961,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "profile"
+          },
+          {
+            "word": "a",
+            "start": 28.884998,
+            "end": 29.044998,
+            "confidence": 0.9996593,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "a"
+          },
+          {
+            "word": "little",
+            "start": 29.044998,
+            "end": 29.285,
+            "confidence": 0.9999763,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "little"
+          },
+          {
+            "word": "better",
+            "start": 29.285,
+            "end": 29.765,
+            "confidence": 0.9992899,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "better."
+          },
+          {
+            "word": "would",
+            "start": 29.765,
+            "end": 30.005,
+            "confidence": 0.99958366,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "Would"
+          },
+          {
+            "word": "that",
+            "start": 30.005,
+            "end": 30.165,
+            "confidence": 0.99994755,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "that"
+          },
+          {
+            "word": "be",
+            "start": 30.165,
+            "end": 30.404999,
+            "confidence": 0.9998386,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "be"
+          },
+          {
+            "word": "okay",
+            "start": 30.404999,
+            "end": 30.904999,
+            "confidence": 0.99953896,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "okay?"
+          },
+          {
+            "word": "i'll",
+            "start": 31.11,
+            "end": 31.61,
+            "confidence": 0.60363287,
+            "speaker": 0,
+            "speaker_confidence": 0.590569,
+            "punctuated_word": "I'll"
+          }
+        ],
+        "speaker": 0,
+        "id": "c8ef86e1-8e3a-4efb-bed0-f84a4f167632"
+      },
+      {
+        "start": 38.15,
+        "end": 39.690002,
+        "confidence": 0.76148266,
+        "channel": 0,
+        "transcript": "I'll learn to the project,",
+        "words": [
+          {
+            "word": "i'll",
+            "start": 38.15,
+            "end": 38.47,
+            "confidence": 0.9143685,
+            "speaker": 1,
+            "speaker_confidence": 0.5258383,
+            "punctuated_word": "I'll"
+          },
+          {
+            "word": "learn",
+            "start": 38.47,
+            "end": 38.87,
+            "confidence": 0.8327054,
+            "speaker": 1,
+            "speaker_confidence": 0.5258383,
+            "punctuated_word": "learn"
+          },
+          {
+            "word": "to",
+            "start": 38.87,
+            "end": 39.03,
+            "confidence": 0.42015085,
+            "speaker": 1,
+            "speaker_confidence": 0.5258383,
+            "punctuated_word": "to"
+          },
+          {
+            "word": "the",
+            "start": 39.03,
+            "end": 39.190002,
+            "confidence": 0.7642279,
+            "speaker": 1,
+            "speaker_confidence": 0.5258383,
+            "punctuated_word": "the"
+          },
+          {
+            "word": "project",
+            "start": 39.190002,
+            "end": 39.690002,
+            "confidence": 0.8759608,
+            "speaker": 1,
+            "speaker_confidence": 0.5258383,
+            "punctuated_word": "project,"
+          }
+        ],
+        "speaker": 1,
+        "id": "d62023a3-e35c-4b8f-9141-c6c386933f94"
+      },
+      {
+        "start": 40.79,
+        "end": 42.17,
+        "confidence": 0.7828723,
+        "channel": 0,
+        "transcript": "oil and gas agency",
+        "words": [
+          {
+            "word": "oil",
+            "start": 40.79,
+            "end": 40.95,
+            "confidence": 0.62096465,
+            "speaker": 1,
+            "speaker_confidence": 0.5258383,
+            "punctuated_word": "oil"
+          },
+          {
+            "word": "and",
+            "start": 40.95,
+            "end": 41.190002,
+            "confidence": 0.7917886,
+            "speaker": 2,
+            "speaker_confidence": 0.6651135,
+            "punctuated_word": "and"
+          },
+          {
+            "word": "gas",
+            "start": 41.190002,
+            "end": 41.67,
+            "confidence": 0.8556495,
+            "speaker": 2,
+            "speaker_confidence": 0.6651135,
+            "punctuated_word": "gas"
+          },
+          {
+            "word": "agency",
+            "start": 41.67,
+            "end": 42.17,
+            "confidence": 0.86308676,
+            "speaker": 2,
+            "speaker_confidence": 0.6651135,
+            "punctuated_word": "agency"
+          }
+        ],
+        "speaker": 2,
+        "id": "30593794-0d4d-4a69-893c-da3a7319f24a"
+      },
+      {
+        "start": 43.43,
+        "end": 44.09,
+        "confidence": 0.91169405,
+        "channel": 0,
+        "transcript": "in foreign.",
+        "words": [
+          {
+            "word": "in",
+            "start": 43.43,
+            "end": 43.59,
+            "confidence": 0.83962375,
+            "speaker": 2,
+            "speaker_confidence": 0.6651135,
+            "punctuated_word": "in"
+          },
+          {
+            "word": "foreign",
+            "start": 43.59,
+            "end": 44.09,
+            "confidence": 0.9837643,
+            "speaker": 2,
+            "speaker_confidence": 0.6651135,
+            "punctuated_word": "foreign."
+          }
+        ],
+        "speaker": 2,
+        "id": "126f9218-c170-4d96-b4b8-53e25c77deb0"
+      },
+      {
+        "start": 48.405,
+        "end": 48.905,
+        "confidence": 0.9936031,
+        "channel": 0,
+        "transcript": "Hello?",
+        "words": [
+          {
+            "word": "hello",
+            "start": 48.405,
+            "end": 48.905,
+            "confidence": 0.9936031,
+            "speaker": 1,
+            "speaker_confidence": 0.51479816,
+            "punctuated_word": "Hello?"
+          }
+        ],
+        "speaker": 1,
+        "id": "9d2b1974-2997-4b67-9fa7-849789bec724"
+      },
+      {
+        "start": 50.964996,
+        "end": 55.144997,
+        "confidence": 0.997443,
+        "channel": 0,
+        "transcript": "Got it. It sounds like you have some experience with projects. Just to clarify,",
+        "words": [
+          {
+            "word": "got",
+            "start": 50.964996,
+            "end": 51.125,
+            "confidence": 0.99948055,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "Got"
+          },
+          {
+            "word": "it",
+            "start": 51.125,
+            "end": 51.524998,
+            "confidence": 0.9998077,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "it."
+          },
+          {
+            "word": "it",
+            "start": 51.524998,
+            "end": 51.765,
+            "confidence": 0.98158616,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "It"
+          },
+          {
+            "word": "sounds",
+            "start": 51.765,
+            "end": 52.004997,
+            "confidence": 0.99807394,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "sounds"
+          },
+          {
+            "word": "like",
+            "start": 52.004997,
+            "end": 52.245,
+            "confidence": 0.9992957,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "like"
+          },
+          {
+            "word": "you",
+            "start": 52.245,
+            "end": 52.405,
+            "confidence": 0.99994075,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "you"
+          },
+          {
+            "word": "have",
+            "start": 52.405,
+            "end": 52.565,
+            "confidence": 0.99980253,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "have"
+          },
+          {
+            "word": "some",
+            "start": 52.565,
+            "end": 52.805,
+            "confidence": 0.9997702,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "some"
+          },
+          {
+            "word": "experience",
+            "start": 52.805,
+            "end": 53.204998,
+            "confidence": 0.9998673,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "experience"
+          },
+          {
+            "word": "with",
+            "start": 53.204998,
+            "end": 53.445,
+            "confidence": 0.9983631,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "with"
+          },
+          {
+            "word": "projects",
+            "start": 53.445,
+            "end": 53.945,
+            "confidence": 0.99957144,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "projects."
+          },
+          {
+            "word": "just",
+            "start": 54.245,
+            "end": 54.484997,
+            "confidence": 0.9965664,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "Just"
+          },
+          {
+            "word": "to",
+            "start": 54.484997,
+            "end": 54.644997,
+            "confidence": 0.9999136,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "to"
+          },
+          {
+            "word": "clarify",
+            "start": 54.644997,
+            "end": 55.144997,
+            "confidence": 0.99216175,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "clarify,"
+          }
+        ],
+        "speaker": 0,
+        "id": "8f943b11-45f5-4c89-b585-71b8b21a1b81"
+      },
+      {
+        "start": 55.445,
+        "end": 57.464996,
+        "confidence": 0.9938548,
+        "channel": 0,
+        "transcript": "are you currently working, studying,",
+        "words": [
+          {
+            "word": "are",
+            "start": 55.445,
+            "end": 55.605,
+            "confidence": 0.99864274,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "are"
+          },
+          {
+            "word": "you",
+            "start": 55.605,
+            "end": 55.844997,
+            "confidence": 0.9998903,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "you"
+          },
+          {
+            "word": "currently",
+            "start": 55.844997,
+            "end": 56.245,
+            "confidence": 0.99980456,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "currently"
+          },
+          {
+            "word": "working",
+            "start": 56.245,
+            "end": 56.745,
+            "confidence": 0.9934046,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "working,"
+          },
+          {
+            "word": "studying",
+            "start": 56.964996,
+            "end": 57.464996,
+            "confidence": 0.9775319,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "studying,"
+          }
+        ],
+        "speaker": 0,
+        "id": "e18b97c7-d451-4caf-b5f8-52260b464ae0"
+      },
+      {
+        "start": 57.765,
+        "end": 59.625,
+        "confidence": 0.9969304,
+        "channel": 0,
+        "transcript": "or in between roles right now?",
+        "words": [
+          {
+            "word": "or",
+            "start": 57.765,
+            "end": 58.004997,
+            "confidence": 0.99966335,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "or"
+          },
+          {
+            "word": "in",
+            "start": 58.004997,
+            "end": 58.085,
+            "confidence": 0.9997148,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "in"
+          },
+          {
+            "word": "between",
+            "start": 58.085,
+            "end": 58.565,
+            "confidence": 0.999959,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "between"
+          },
+          {
+            "word": "roles",
+            "start": 58.565,
+            "end": 58.885,
+            "confidence": 0.9867578,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "roles"
+          },
+          {
+            "word": "right",
+            "start": 58.885,
+            "end": 59.125,
+            "confidence": 0.99648345,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "right"
+          },
+          {
+            "word": "now",
+            "start": 59.125,
+            "end": 59.625,
+            "confidence": 0.9990046,
+            "speaker": 0,
+            "speaker_confidence": 0.89906895,
+            "punctuated_word": "now?"
+          }
+        ],
+        "speaker": 0,
+        "id": "f49e188f-9d98-4194-a279-b247087fd4b8"
+      },
+      {
+        "start": 60.004997,
+        "end": 60.905,
+        "confidence": 0.9474741,
+        "channel": 0,
+        "transcript": "Studying yesterday.",
+        "words": [
+          {
+            "word": "studying",
+            "start": 60.004997,
+            "end": 60.405,
+            "confidence": 0.9007851,
+            "speaker": 2,
+            "speaker_confidence": 0.48739856,
+            "punctuated_word": "Studying"
+          },
+          {
+            "word": "yesterday",
+            "start": 60.405,
+            "end": 60.905,
+            "confidence": 0.99416316,
+            "speaker": 2,
+            "speaker_confidence": 0.48739856,
+            "punctuated_word": "yesterday."
+          }
+        ],
+        "speaker": 2,
+        "id": "4fe83d46-8972-4a33-b24a-8ae40e080f18"
+      },
+      {
+        "start": 63.449997,
+        "end": 65.31,
+        "confidence": 0.8732835,
+        "channel": 0,
+        "transcript": "Electrical engineering pass out.",
+        "words": [
+          {
+            "word": "electrical",
+            "start": 63.449997,
+            "end": 63.949997,
+            "confidence": 0.99583745,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "Electrical"
+          },
+          {
+            "word": "engineering",
+            "start": 64.009995,
+            "end": 64.509995,
+            "confidence": 0.9570015,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "engineering"
+          },
+          {
+            "word": "pass",
+            "start": 64.65,
+            "end": 64.81,
+            "confidence": 0.8237369,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "pass"
+          },
+          {
+            "word": "out",
+            "start": 64.81,
+            "end": 65.31,
+            "confidence": 0.71655816,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "out."
+          }
+        ],
+        "speaker": 2,
+        "id": "01129b7c-50c5-4f83-9879-eae586795399"
+      },
+      {
+        "start": 66.49,
+        "end": 67.63,
+        "confidence": 0.85125345,
+        "channel": 0,
+        "transcript": "Batch twenty twenty.",
+        "words": [
+          {
+            "word": "batch",
+            "start": 66.49,
+            "end": 66.81,
+            "confidence": 0.75743735,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "Batch"
+          },
+          {
+            "word": "twenty",
+            "start": 66.81,
+            "end": 67.13,
+            "confidence": 0.99092215,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "twenty"
+          },
+          {
+            "word": "twenty",
+            "start": 67.13,
+            "end": 67.63,
+            "confidence": 0.80540085,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "twenty."
+          }
+        ],
+        "speaker": 2,
+        "id": "ff6b85b6-ad6c-4c7b-9c6b-b8010a385cb9"
+      },
+      {
+        "start": 68.09,
+        "end": 70.75,
+        "confidence": 0.9769401,
+        "channel": 0,
+        "transcript": "24 pass out batch. Thanks for sharing.",
+        "words": [
+          {
+            "word": "24",
+            "start": 68.09,
+            "end": 68.729996,
+            "confidence": 0.9896916,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "24"
+          },
+          {
+            "word": "pass",
+            "start": 68.729996,
+            "end": 68.97,
+            "confidence": 0.94041455,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "pass"
+          },
+          {
+            "word": "out",
+            "start": 68.97,
+            "end": 69.21,
+            "confidence": 0.98472613,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "out"
+          },
+          {
+            "word": "batch",
+            "start": 69.21,
+            "end": 69.71,
+            "confidence": 0.9424248,
+            "speaker": 2,
+            "speaker_confidence": 0.61542845,
+            "punctuated_word": "batch."
+          },
+          {
+            "word": "thanks",
+            "start": 69.77,
+            "end": 70.009995,
+            "confidence": 0.9968562,
+            "speaker": 0,
+            "speaker_confidence": 0.34377718,
+            "punctuated_word": "Thanks"
+          },
+          {
+            "word": "for",
+            "start": 70.009995,
+            "end": 70.25,
+            "confidence": 0.99945635,
+            "speaker": 0,
+            "speaker_confidence": 0.34377718,
+            "punctuated_word": "for"
+          },
+          {
+            "word": "sharing",
+            "start": 70.25,
+            "end": 70.75,
+            "confidence": 0.9850108,
+            "speaker": 0,
+            "speaker_confidence": 0.34377718,
+            "punctuated_word": "sharing."
+          }
+        ],
+        "speaker": 2,
+        "id": "098ff580-1c07-4370-9ddd-faa8687a8739"
+      },
+      {
+        "start": 72.97,
+        "end": 73.47,
+        "confidence": 0.9954411,
+        "channel": 0,
+        "transcript": "Hello?",
+        "words": [
+          {
+            "word": "hello",
+            "start": 72.97,
+            "end": 73.47,
+            "confidence": 0.9954411,
+            "speaker": 2,
+            "speaker_confidence": 0.32798803,
+            "punctuated_word": "Hello?"
+          }
+        ],
+        "speaker": 2,
+        "id": "e523da80-9edd-443c-9691-10d5caf7e867"
+      },
+      {
+        "start": 73.85,
+        "end": 74.909996,
+        "confidence": 0.99813765,
+        "channel": 0,
+        "transcript": "Thanks for sharing.",
+        "words": [
+          {
+            "word": "thanks",
+            "start": 73.85,
+            "end": 74.17,
+            "confidence": 0.9993507,
+            "speaker": 0,
+            "speaker_confidence": 0.36096632,
+            "punctuated_word": "Thanks"
+          },
+          {
+            "word": "for",
+            "start": 74.17,
+            "end": 74.409996,
+            "confidence": 0.9997062,
+            "speaker": 0,
+            "speaker_confidence": 0.36096632,
+            "punctuated_word": "for"
+          },
+          {
+            "word": "sharing",
+            "start": 74.409996,
+            "end": 74.909996,
+            "confidence": 0.99535584,
+            "speaker": 0,
+            "speaker_confidence": 0.36096632,
+            "punctuated_word": "sharing."
+          }
+        ],
+        "speaker": 0,
+        "id": "490983be-ab4e-4b77-9219-8d9529b51b59"
+      },
+      {
+        "start": 75.745,
+        "end": 77.045,
+        "confidence": 0.8644781,
+        "channel": 0,
+        "transcript": "Yeah. Thanks for sharing.",
+        "words": [
+          {
+            "word": "yeah",
+            "start": 75.745,
+            "end": 75.985,
+            "confidence": 0.5757952,
+            "speaker": 2,
+            "speaker_confidence": 0.5966925,
+            "punctuated_word": "Yeah."
+          },
+          {
+            "word": "thanks",
+            "start": 75.985,
+            "end": 76.385,
+            "confidence": 0.88861865,
+            "speaker": 2,
+            "speaker_confidence": 0.5966925,
+            "punctuated_word": "Thanks"
+          },
+          {
+            "word": "for",
+            "start": 76.385,
+            "end": 76.545,
+            "confidence": 0.9968112,
+            "speaker": 2,
+            "speaker_confidence": 0.5966925,
+            "punctuated_word": "for"
+          },
+          {
+            "word": "sharing",
+            "start": 76.545,
+            "end": 77.045,
+            "confidence": 0.99668735,
+            "speaker": 2,
+            "speaker_confidence": 0.5966925,
+            "punctuated_word": "sharing."
+          }
+        ],
+        "speaker": 2,
+        "id": "baf56010-d755-4f9a-8a77-2b79b1371e90"
+      },
+      {
+        "start": 79.025,
+        "end": 83.045,
+        "confidence": 0.974996,
+        "channel": 0,
+        "transcript": "Got it. Ashish. So you're currently studying electrical engineering and",
+        "words": [
+          {
+            "word": "got",
+            "start": 79.025,
+            "end": 79.185,
+            "confidence": 0.9984694,
+            "speaker": 0,
+            "speaker_confidence": 0.40058404,
+            "punctuated_word": "Got"
+          },
+          {
+            "word": "it",
+            "start": 79.185,
+            "end": 79.665,
+            "confidence": 0.9885738,
+            "speaker": 0,
+            "speaker_confidence": 0.40058404,
+            "punctuated_word": "it."
+          },
+          {
+            "word": "ashish",
+            "start": 79.665,
+            "end": 80.165,
+            "confidence": 0.84776753,
+            "speaker": 0,
+            "speaker_confidence": 0.64588326,
+            "punctuated_word": "Ashish."
+          },
+          {
+            "word": "so",
+            "start": 80.385,
+            "end": 80.545,
+            "confidence": 0.9985684,
+            "speaker": 0,
+            "speaker_confidence": 0.64588326,
+            "punctuated_word": "So"
+          },
+          {
+            "word": "you're",
+            "start": 80.545,
+            "end": 80.784996,
+            "confidence": 0.9969343,
+            "speaker": 0,
+            "speaker_confidence": 0.64588326,
+            "punctuated_word": "you're"
+          },
+          {
+            "word": "currently",
+            "start": 80.784996,
+            "end": 81.185,
+            "confidence": 0.99983215,
+            "speaker": 0,
+            "speaker_confidence": 0.64588326,
+            "punctuated_word": "currently"
+          },
+          {
+            "word": "studying",
+            "start": 81.185,
+            "end": 81.585,
+            "confidence": 0.9988827,
+            "speaker": 0,
+            "speaker_confidence": 0.64588326,
+            "punctuated_word": "studying"
+          },
+          {
+            "word": "electrical",
+            "start": 81.585,
+            "end": 82.065,
+            "confidence": 0.99835867,
+            "speaker": 0,
+            "speaker_confidence": 0.64588326,
+            "punctuated_word": "electrical"
+          },
+          {
+            "word": "engineering",
+            "start": 82.065,
+            "end": 82.545,
+            "confidence": 0.99991035,
+            "speaker": 0,
+            "speaker_confidence": 0.64588326,
+            "punctuated_word": "engineering"
+          },
+          {
+            "word": "and",
+            "start": 82.545,
+            "end": 83.045,
+            "confidence": 0.9226627,
+            "speaker": 0,
+            "speaker_confidence": 0.64588326,
+            "punctuated_word": "and"
+          }
+        ],
+        "speaker": 0,
+        "id": "244c7a77-a4af-4ce5-9ac6-e1f6fe9dcaf8"
+      },
+      {
+        "start": 84.545,
+        "end": 90.99,
+        "confidence": 0.9330597,
+        "channel": 0,
+        "transcript": "Yes. Got it. Ashish. So you're currently studying electrical engineering and will graduate in 2024.",
+        "words": [
+          {
+            "word": "yes",
+            "start": 84.545,
+            "end": 84.945,
+            "confidence": 0.7300198,
+            "speaker": 0,
+            "speaker_confidence": 0.36321414,
+            "punctuated_word": "Yes."
+          },
+          {
+            "word": "got",
+            "start": 84.945,
+            "end": 85.104996,
+            "confidence": 0.93481666,
+            "speaker": 0,
+            "speaker_confidence": 0.36321414,
+            "punctuated_word": "Got"
+          },
+          {
+            "word": "it",
+            "start": 85.104996,
+            "end": 85.265,
+            "confidence": 0.8413503,
+            "speaker": 0,
+            "speaker_confidence": 0.36321414,
+            "punctuated_word": "it."
+          },
+          {
+            "word": "ashish",
+            "start": 85.265,
+            "end": 85.765,
+            "confidence": 0.9923944,
+            "speaker": 0,
+            "speaker_confidence": 0.36321414,
+            "punctuated_word": "Ashish."
+          },
+          {
+            "word": "so",
+            "start": 85.985,
+            "end": 86.305,
+            "confidence": 0.5770769,
+            "speaker": 0,
+            "speaker_confidence": 0.69560647,
+            "punctuated_word": "So"
+          },
+          {
+            "word": "you're",
+            "start": 86.305,
+            "end": 86.465,
+            "confidence": 0.99899447,
+            "speaker": 0,
+            "speaker_confidence": 0.69560647,
+            "punctuated_word": "you're"
+          },
+          {
+            "word": "currently",
+            "start": 86.465,
+            "end": 86.945,
+            "confidence": 0.9997372,
+            "speaker": 0,
+            "speaker_confidence": 0.69560647,
+            "punctuated_word": "currently"
+          },
+          {
+            "word": "studying",
+            "start": 86.945,
+            "end": 87.345,
+            "confidence": 0.9996623,
+            "speaker": 0,
+            "speaker_confidence": 0.69560647,
+            "punctuated_word": "studying"
+          },
+          {
+            "word": "electrical",
+            "start": 87.345,
+            "end": 87.825,
+            "confidence": 0.9996257,
+            "speaker": 0,
+            "speaker_confidence": 0.69560647,
+            "punctuated_word": "electrical"
+          },
+          {
+            "word": "engineering",
+            "start": 87.825,
+            "end": 88.305,
+            "confidence": 0.999926,
+            "speaker": 0,
+            "speaker_confidence": 0.69560647,
+            "punctuated_word": "engineering"
+          },
+          {
+            "word": "and",
+            "start": 88.305,
+            "end": 88.545,
+            "confidence": 0.9845154,
+            "speaker": 0,
+            "speaker_confidence": 0.69560647,
+            "punctuated_word": "and"
+          },
+          {
+            "word": "will",
+            "start": 88.545,
+            "end": 88.784996,
+            "confidence": 0.99735343,
+            "speaker": 0,
+            "speaker_confidence": 0.69560647,
+            "punctuated_word": "will"
+          },
+          {
+            "word": "graduate",
+            "start": 88.784996,
+            "end": 89.284996,
+            "confidence": 0.99776435,
+            "speaker": 0,
+            "speaker_confidence": 0.69560647,
+            "punctuated_word": "graduate"
+          },
+          {
+            "word": "in",
+            "start": 89.345,
+            "end": 89.825,
+            "confidence": 0.98139566,
+            "speaker": 0,
+            "speaker_confidence": 0.69560647,
+            "punctuated_word": "in"
+          },
+          {
+            "word": "2024",
+            "start": 89.825,
+            "end": 90.99,
+            "confidence": 0.96126336,
+            "speaker": 0,
+            "speaker_confidence": 0.59060425,
+            "punctuated_word": "2024."
+          }
+        ],
+        "speaker": 0,
+        "id": "fb099af6-d22f-4ae3-9fee-d0ddecc59288"
+      },
+      {
+        "start": 91.31,
+        "end": 95.009995,
+        "confidence": 0.97580576,
+        "channel": 0,
+        "transcript": "What made you explore cryo? Is there a particular goal or challenge",
+        "words": [
+          {
+            "word": "what",
+            "start": 91.31,
+            "end": 91.47,
+            "confidence": 0.9969446,
+            "speaker": 0,
+            "speaker_confidence": 0.5381031,
+            "punctuated_word": "What"
+          },
+          {
+            "word": "made",
+            "start": 91.47,
+            "end": 91.71,
+            "confidence": 0.9988851,
+            "speaker": 0,
+            "speaker_confidence": 0.5381031,
+            "punctuated_word": "made"
+          },
+          {
+            "word": "you",
+            "start": 91.71,
+            "end": 91.95,
+            "confidence": 0.9997303,
+            "speaker": 0,
+            "speaker_confidence": 0.5381031,
+            "punctuated_word": "you"
+          },
+          {
+            "word": "explore",
+            "start": 91.95,
+            "end": 92.35,
+            "confidence": 0.99813986,
+            "speaker": 0,
+            "speaker_confidence": 0.5381031,
+            "punctuated_word": "explore"
+          },
+          {
+            "word": "cryo",
+            "start": 92.35,
+            "end": 92.85,
+            "confidence": 0.8916953,
+            "speaker": 0,
+            "speaker_confidence": 0.5381031,
+            "punctuated_word": "cryo?"
+          },
+          {
+            "word": "is",
+            "start": 92.99,
+            "end": 93.229996,
+            "confidence": 0.9980915,
+            "speaker": 0,
+            "speaker_confidence": 0.45275575,
+            "punctuated_word": "Is"
+          },
+          {
+            "word": "there",
+            "start": 93.229996,
+            "end": 93.39,
+            "confidence": 0.9999368,
+            "speaker": 0,
+            "speaker_confidence": 0.45275575,
+            "punctuated_word": "there"
+          },
+          {
+            "word": "a",
+            "start": 93.39,
+            "end": 93.549995,
+            "confidence": 0.99965465,
+            "speaker": 0,
+            "speaker_confidence": 0.45275575,
+            "punctuated_word": "a"
+          },
+          {
+            "word": "particular",
+            "start": 93.549995,
+            "end": 94.03,
+            "confidence": 0.9999211,
+            "speaker": 0,
+            "speaker_confidence": 0.45275575,
+            "punctuated_word": "particular"
+          },
+          {
+            "word": "goal",
+            "start": 94.03,
+            "end": 94.27,
+            "confidence": 0.99971133,
+            "speaker": 0,
+            "speaker_confidence": 0.45275575,
+            "punctuated_word": "goal"
+          },
+          {
+            "word": "or",
+            "start": 94.27,
+            "end": 94.509995,
+            "confidence": 0.99822694,
+            "speaker": 0,
+            "speaker_confidence": 0.45275575,
+            "punctuated_word": "or"
+          },
+          {
+            "word": "challenge",
+            "start": 94.509995,
+            "end": 95.009995,
+            "confidence": 0.82873154,
+            "speaker": 0,
+            "speaker_confidence": 0.45275575,
+            "punctuated_word": "challenge"
+          }
+        ],
+        "speaker": 0,
+        "id": "b92b3093-1205-44dd-807b-fb478831e08d"
+      },
+      {
+        "start": 97.07,
+        "end": 102.83,
+        "confidence": 0.95344937,
+        "channel": 0,
+        "transcript": "Got it, Ashish. So you're currently studying electrical engineering and will graduate in 2024.",
+        "words": [
+          {
+            "word": "got",
+            "start": 97.07,
+            "end": 97.31,
+            "confidence": 0.77270854,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "Got"
+          },
+          {
+            "word": "it",
+            "start": 97.31,
+            "end": 97.79,
+            "confidence": 0.82724047,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "it,"
+          },
+          {
+            "word": "ashish",
+            "start": 97.79,
+            "end": 98.29,
+            "confidence": 0.79780895,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "Ashish."
+          },
+          {
+            "word": "so",
+            "start": 98.43,
+            "end": 98.93,
+            "confidence": 0.97083855,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "So"
+          },
+          {
+            "word": "you're",
+            "start": 98.99,
+            "end": 99.229996,
+            "confidence": 0.992885,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "you're"
+          },
+          {
+            "word": "currently",
+            "start": 99.229996,
+            "end": 99.63,
+            "confidence": 0.9992499,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "currently"
+          },
+          {
+            "word": "studying",
+            "start": 99.63,
+            "end": 100.03,
+            "confidence": 0.9976259,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "studying"
+          },
+          {
+            "word": "electrical",
+            "start": 100.03,
+            "end": 100.509995,
+            "confidence": 0.99928826,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "electrical"
+          },
+          {
+            "word": "engineering",
+            "start": 100.509995,
+            "end": 100.909996,
+            "confidence": 0.9999316,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "engineering"
+          },
+          {
+            "word": "and",
+            "start": 100.909996,
+            "end": 101.149994,
+            "confidence": 0.9936399,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "and"
+          },
+          {
+            "word": "will",
+            "start": 101.149994,
+            "end": 101.31,
+            "confidence": 0.99926335,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "will"
+          },
+          {
+            "word": "graduate",
+            "start": 101.31,
+            "end": 101.79,
+            "confidence": 0.99995196,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "graduate"
+          },
+          {
+            "word": "in",
+            "start": 101.79,
+            "end": 101.95,
+            "confidence": 0.9995034,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "in"
+          },
+          {
+            "word": "2024",
+            "start": 101.95,
+            "end": 102.83,
+            "confidence": 0.99835443,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "2024."
+          }
+        ],
+        "speaker": 0,
+        "id": "114f0b7b-995f-4be6-a484-a0ae01c379f4"
+      },
+      {
+        "start": 102.83,
+        "end": 107.895,
+        "confidence": 0.98472255,
+        "channel": 0,
+        "transcript": "That's a solid background. What made you explore cryo? Is there a particular goal or challenge",
+        "words": [
+          {
+            "word": "that's",
+            "start": 102.83,
+            "end": 103.07,
+            "confidence": 0.9998827,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "That's"
+          },
+          {
+            "word": "a",
+            "start": 103.07,
+            "end": 103.149994,
+            "confidence": 0.9996855,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "a"
+          },
+          {
+            "word": "solid",
+            "start": 103.149994,
+            "end": 103.47,
+            "confidence": 0.9999684,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "solid"
+          },
+          {
+            "word": "background",
+            "start": 103.47,
+            "end": 103.97,
+            "confidence": 0.99993235,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "background."
+          },
+          {
+            "word": "what",
+            "start": 104.195,
+            "end": 104.435,
+            "confidence": 0.99849,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "What"
+          },
+          {
+            "word": "made",
+            "start": 104.435,
+            "end": 104.595,
+            "confidence": 0.99959534,
+            "speaker": 0,
+            "speaker_confidence": 0.8455004,
+            "punctuated_word": "made"
+          },
+          {
+            "word": "you",
+            "start": 104.595,
+            "end": 104.755,
+            "confidence": 0.9997969,
+            "speaker": 0,
+            "speaker_confidence": 0.56767327,
+            "punctuated_word": "you"
+          },
+          {
+            "word": "explore",
+            "start": 104.755,
+            "end": 105.255,
+            "confidence": 0.998374,
+            "speaker": 0,
+            "speaker_confidence": 0.56767327,
+            "punctuated_word": "explore"
+          },
+          {
+            "word": "cryo",
+            "start": 105.314995,
+            "end": 105.814995,
+            "confidence": 0.77021766,
+            "speaker": 0,
+            "speaker_confidence": 0.56767327,
+            "punctuated_word": "cryo?"
+          },
+          {
+            "word": "is",
+            "start": 105.954994,
+            "end": 106.115,
+            "confidence": 0.99955684,
+            "speaker": 0,
+            "speaker_confidence": 0.56767327,
+            "punctuated_word": "Is"
+          },
+          {
+            "word": "there",
+            "start": 106.115,
+            "end": 106.274994,
+            "confidence": 0.9998864,
+            "speaker": 0,
+            "speaker_confidence": 0.56767327,
+            "punctuated_word": "there"
+          },
+          {
+            "word": "a",
+            "start": 106.274994,
+            "end": 106.354996,
+            "confidence": 0.9995402,
+            "speaker": 0,
+            "speaker_confidence": 0.5498273,
+            "punctuated_word": "a"
+          },
+          {
+            "word": "particular",
+            "start": 106.354996,
+            "end": 106.854996,
+            "confidence": 0.9998759,
+            "speaker": 0,
+            "speaker_confidence": 0.5498273,
+            "punctuated_word": "particular"
+          },
+          {
+            "word": "goal",
+            "start": 106.915,
+            "end": 107.235,
+            "confidence": 0.9996321,
+            "speaker": 0,
+            "speaker_confidence": 0.5498273,
+            "punctuated_word": "goal"
+          },
+          {
+            "word": "or",
+            "start": 107.235,
+            "end": 107.395,
+            "confidence": 0.9993911,
+            "speaker": 0,
+            "speaker_confidence": 0.5498273,
+            "punctuated_word": "or"
+          },
+          {
+            "word": "challenge",
+            "start": 107.395,
+            "end": 107.895,
+            "confidence": 0.9917365,
+            "speaker": 0,
+            "speaker_confidence": 0.5498273,
+            "punctuated_word": "challenge"
+          }
+        ],
+        "speaker": 0,
+        "id": "77dccaef-f751-486e-acc8-14768818e181"
+      },
+      {
+        "start": 108.354996,
+        "end": 110.615,
+        "confidence": 0.99818766,
+        "channel": 0,
+        "transcript": "on your mind regarding your career in tech?",
+        "words": [
+          {
+            "word": "on",
+            "start": 108.354996,
+            "end": 108.515,
+            "confidence": 0.9994012,
+            "speaker": 0,
+            "speaker_confidence": 0.5498273,
+            "punctuated_word": "on"
+          },
+          {
+            "word": "your",
+            "start": 108.515,
+            "end": 108.674995,
+            "confidence": 0.9999107,
+            "speaker": 0,
+            "speaker_confidence": 0.6192458,
+            "punctuated_word": "your"
+          },
+          {
+            "word": "mind",
+            "start": 108.674995,
+            "end": 108.994995,
+            "confidence": 0.99982697,
+            "speaker": 0,
+            "speaker_confidence": 0.6192458,
+            "punctuated_word": "mind"
+          },
+          {
+            "word": "regarding",
+            "start": 108.994995,
+            "end": 109.475,
+            "confidence": 0.9995291,
+            "speaker": 0,
+            "speaker_confidence": 0.6192458,
+            "punctuated_word": "regarding"
+          },
+          {
+            "word": "your",
+            "start": 109.475,
+            "end": 109.634995,
+            "confidence": 0.99910885,
+            "speaker": 0,
+            "speaker_confidence": 0.6192458,
+            "punctuated_word": "your"
+          },
+          {
+            "word": "career",
+            "start": 109.634995,
+            "end": 109.954994,
+            "confidence": 0.99763584,
+            "speaker": 0,
+            "speaker_confidence": 0.6192458,
+            "punctuated_word": "career"
+          },
+          {
+            "word": "in",
+            "start": 109.954994,
+            "end": 110.115,
+            "confidence": 0.99167305,
+            "speaker": 0,
+            "speaker_confidence": 0.6192458,
+            "punctuated_word": "in"
+          },
+          {
+            "word": "tech",
+            "start": 110.115,
+            "end": 110.615,
+            "confidence": 0.9984156,
+            "speaker": 0,
+            "speaker_confidence": 0.6192458,
+            "punctuated_word": "tech?"
+          }
+        ],
+        "speaker": 0,
+        "id": "1e149abf-5989-4ee1-b91b-5f7e3b9e34ec"
+      },
+      {
+        "start": 111.314995,
+        "end": 111.814995,
+        "confidence": 0.9990403,
+        "channel": 0,
+        "transcript": "Yes.",
+        "words": [
+          {
+            "word": "yes",
+            "start": 111.314995,
+            "end": 111.814995,
+            "confidence": 0.9990403,
+            "speaker": 0,
+            "speaker_confidence": 0.014956951,
+            "punctuated_word": "Yes."
+          }
+        ],
+        "speaker": 0,
+        "id": "d11d1683-6d53-4d93-878d-f344057b6d38"
+      },
+      {
+        "start": 123.729996,
+        "end": 124.229996,
+        "confidence": 0.71957487,
+        "channel": 0,
+        "transcript": "Language",
+        "words": [
+          {
+            "word": "language",
+            "start": 123.729996,
+            "end": 124.229996,
+            "confidence": 0.71957487,
+            "speaker": 0,
+            "speaker_confidence": 0.2263462,
+            "punctuated_word": "Language"
+          }
+        ],
+        "speaker": 0,
+        "id": "595ce8bf-dfbe-417c-a9c3-284341675479"
+      },
+      {
+        "start": 150.06,
+        "end": 150.56,
+        "confidence": 0.39713204,
+        "channel": 0,
+        "transcript": "project",
+        "words": [
+          {
+            "word": "project",
+            "start": 150.06,
+            "end": 150.56,
+            "confidence": 0.39713204,
+            "speaker": 0,
+            "speaker_confidence": 0.6592476,
+            "punctuated_word": "project"
+          }
+        ],
+        "speaker": 0,
+        "id": "263608a0-1ced-4947-bb44-5cc38bcbd0b8"
+      },
+      {
+        "start": 151.82,
+        "end": 152.32,
+        "confidence": 0.34001562,
+        "channel": 0,
+        "transcript": "coding",
+        "words": [
+          {
+            "word": "coding",
+            "start": 151.82,
+            "end": 152.32,
+            "confidence": 0.34001562,
+            "speaker": 0,
+            "speaker_confidence": 0.6592476,
+            "punctuated_word": "coding"
+          }
+        ],
+        "speaker": 0,
+        "id": "31f9648b-8ed0-4661-91ad-f13e27b07f29"
+      },
+      {
+        "start": 152.86,
+        "end": 153.36,
+        "confidence": 0.47089356,
+        "channel": 0,
+        "transcript": "high.",
+        "words": [
+          {
+            "word": "high",
+            "start": 152.86,
+            "end": 153.36,
+            "confidence": 0.47089356,
+            "speaker": 0,
+            "speaker_confidence": 0.6592476,
+            "punctuated_word": "high."
+          }
+        ],
+        "speaker": 0,
+        "id": "e4ff4a07-9535-4d33-8ed6-1bcbe9b0df45"
+      },
+      {
+        "start": 154.155,
+        "end": 154.655,
+        "confidence": 0.9926444,
+        "channel": 0,
+        "transcript": "No.",
+        "words": [
+          {
+            "word": "no",
+            "start": 154.155,
+            "end": 154.655,
+            "confidence": 0.9926444,
+            "speaker": 1,
+            "speaker_confidence": 0.48125815,
+            "punctuated_word": "No."
+          }
+        ],
+        "speaker": 1,
+        "id": "b3b30702-29bc-4218-aa70-eb006a770690"
+      },
+      {
+        "start": 191.205,
+        "end": 191.705,
+        "confidence": 0.93633187,
+        "channel": 0,
+        "transcript": "Yes.",
+        "words": [
+          {
+            "word": "yes",
+            "start": 191.205,
+            "end": 191.705,
+            "confidence": 0.93633187,
+            "speaker": 0,
+            "speaker_confidence": 0.0,
+            "punctuated_word": "Yes."
+          }
+        ],
+        "speaker": 0,
+        "id": "617b6a99-2c9b-405c-85ee-d22472ab336e"
+      },
+      {
+        "start": 216.715,
+        "end": 217.215,
+        "confidence": 0.5481894,
+        "channel": 0,
+        "transcript": "Development.",
+        "words": [
+          {
+            "word": "development",
+            "start": 216.715,
+            "end": 217.215,
+            "confidence": 0.5481894,
+            "speaker": 0,
+            "speaker_confidence": 0.73817575,
+            "punctuated_word": "Development."
+          }
+        ],
+        "speaker": 0,
+        "id": "0063c864-f99f-46ff-a165-bd7ef475004a"
+      },
+      {
+        "start": 217.595,
+        "end": 218.415,
+        "confidence": 0.8153064,
+        "channel": 0,
+        "transcript": "QA automation,",
+        "words": [
+          {
+            "word": "qa",
+            "start": 217.595,
+            "end": 217.915,
+            "confidence": 0.9748589,
+            "speaker": 0,
+            "speaker_confidence": 0.73817575,
+            "punctuated_word": "QA"
+          },
+          {
+            "word": "automation",
+            "start": 217.915,
+            "end": 218.415,
+            "confidence": 0.65575397,
+            "speaker": 0,
+            "speaker_confidence": 0.73817575,
+            "punctuated_word": "automation,"
+          }
+        ],
+        "speaker": 0,
+        "id": "a6ffdf16-3651-438f-8b85-ebeeb015ff52"
+      },
+      {
+        "start": 219.035,
+        "end": 220.735,
+        "confidence": 0.94884974,
+        "channel": 0,
+        "transcript": "our data analytics program",
+        "words": [
+          {
+            "word": "our",
+            "start": 219.035,
+            "end": 219.275,
+            "confidence": 0.8537465,
+            "speaker": 0,
+            "speaker_confidence": 0.73817575,
+            "punctuated_word": "our"
+          },
+          {
+            "word": "data",
+            "start": 219.275,
+            "end": 219.675,
+            "confidence": 0.9947113,
+            "speaker": 0,
+            "speaker_confidence": 0.73817575,
+            "punctuated_word": "data"
+          },
+          {
+            "word": "analytics",
+            "start": 219.675,
+            "end": 220.175,
+            "confidence": 0.98685735,
+            "speaker": 0,
+            "speaker_confidence": 0.73817575,
+            "punctuated_word": "analytics"
+          },
+          {
+            "word": "program",
+            "start": 220.235,
+            "end": 220.735,
+            "confidence": 0.9600838,
+            "speaker": 0,
+            "speaker_confidence": 0.73817575,
+            "punctuated_word": "program"
+          }
+        ],
+        "speaker": 0,
+        "id": "bf32aedf-2962-42bd-89d7-698079eb5bd1"
+      },
+      {
+        "start": 223.11499,
+        "end": 223.61499,
+        "confidence": 0.6828356,
+        "channel": 0,
+        "transcript": "development",
+        "words": [
+          {
+            "word": "development",
+            "start": 223.11499,
+            "end": 223.61499,
+            "confidence": 0.6828356,
+            "speaker": 0,
+            "speaker_confidence": 0.63443476,
+            "punctuated_word": "development"
+          }
+        ],
+        "speaker": 0,
+        "id": "ca5a511e-e14d-4e2c-aef6-dc1c996c89c6"
+      },
+      {
+        "start": 224.075,
+        "end": 224.575,
+        "confidence": 0.8894829,
+        "channel": 0,
+        "transcript": "program.",
+        "words": [
+          {
+            "word": "program",
+            "start": 224.075,
+            "end": 224.575,
+            "confidence": 0.8894829,
+            "speaker": 0,
+            "speaker_confidence": 0.63443476,
+            "punctuated_word": "program."
+          }
+        ],
+        "speaker": 0,
+        "id": "d1ef47ad-f0b2-4b4c-acf1-31ca78a2d04a"
+      },
+      {
+        "start": 230.01,
+        "end": 230.51,
+        "confidence": 0.9207102,
+        "channel": 0,
+        "transcript": "Yes.",
+        "words": [
+          {
+            "word": "yes",
+            "start": 230.01,
+            "end": 230.51,
+            "confidence": 0.9207102,
+            "speaker": 2,
+            "speaker_confidence": 0.45566034,
+            "punctuated_word": "Yes."
+          }
+        ],
+        "speaker": 2,
+        "id": "48ad1e33-cea7-4df5-93fd-a8cf4ead1ed3"
+      },
+      {
+        "start": 273.625,
+        "end": 274.125,
+        "confidence": 0.75304073,
+        "channel": 0,
+        "transcript": "Yes.",
+        "words": [
+          {
+            "word": "yes",
+            "start": 273.625,
+            "end": 274.125,
+            "confidence": 0.75304073,
+            "speaker": 1,
+            "speaker_confidence": 0.36193168,
+            "punctuated_word": "Yes."
+          }
+        ],
+        "speaker": 1,
+        "id": "b94e669b-52ba-4b72-b6ff-cdbbcef5b71d"
+      },
+      {
+        "start": 290.55,
+        "end": 291.05,
+        "confidence": 0.85213447,
+        "channel": 0,
+        "transcript": "Yes.",
+        "words": [
+          {
+            "word": "yes",
+            "start": 290.55,
+            "end": 291.05,
+            "confidence": 0.85213447,
+            "speaker": 0,
+            "speaker_confidence": 0.01570344,
+            "punctuated_word": "Yes."
+          }
+        ],
+        "speaker": 0,
+        "id": "800c27f5-3f79-44d9-8c7a-417f6b690a15"
+      },
+      {
+        "start": 294.38998,
+        "end": 294.88998,
+        "confidence": 0.6816068,
+        "channel": 0,
+        "transcript": "Shandar.",
+        "words": [
+          {
+            "word": "shandar",
+            "start": 294.38998,
+            "end": 294.88998,
+            "confidence": 0.6816068,
+            "speaker": 0,
+            "speaker_confidence": 0.31127042,
+            "punctuated_word": "Shandar."
+          }
+        ],
+        "speaker": 0,
+        "id": "ca156900-a227-4733-bb56-052d2afc25a0"
+      },
+      {
+        "start": 308.56998,
+        "end": 309.06998,
+        "confidence": 0.84335995,
+        "channel": 0,
+        "transcript": "Yes.",
+        "words": [
+          {
+            "word": "yes",
+            "start": 308.56998,
+            "end": 309.06998,
+            "confidence": 0.84335995,
+            "speaker": 2,
+            "speaker_confidence": 0.340468,
+            "punctuated_word": "Yes."
+          }
+        ],
+        "speaker": 2,
+        "id": "e659bc90-f11e-4415-b5ce-bde45b4981b0"
+      },
+      {
+        "start": 332.265,
+        "end": 333.885,
+        "confidence": 0.98920524,
+        "channel": 0,
+        "transcript": "Hey. Are you still there?",
+        "words": [
+          {
+            "word": "hey",
+            "start": 332.265,
+            "end": 332.665,
+            "confidence": 0.95362777,
+            "speaker": 0,
+            "speaker_confidence": 0.50072515,
+            "punctuated_word": "Hey."
+          },
+          {
+            "word": "are",
+            "start": 332.665,
+            "end": 332.90503,
+            "confidence": 0.99834824,
+            "speaker": 0,
+            "speaker_confidence": 0.50072515,
+            "punctuated_word": "Are"
+          },
+          {
+            "word": "you",
+            "start": 332.90503,
+            "end": 333.14502,
+            "confidence": 0.99972504,
+            "speaker": 0,
+            "speaker_confidence": 0.50072515,
+            "punctuated_word": "you"
+          },
+          {
+            "word": "still",
+            "start": 333.14502,
+            "end": 333.385,
+            "confidence": 0.9990582,
+            "speaker": 0,
+            "speaker_confidence": 0.50072515,
+            "punctuated_word": "still"
+          },
+          {
+            "word": "there",
+            "start": 333.385,
+            "end": 333.885,
+            "confidence": 0.99526674,
+            "speaker": 0,
+            "speaker_confidence": 0.50072515,
+            "punctuated_word": "there?"
+          }
+        ],
+        "speaker": 0,
+        "id": "8fb3a207-1e83-4fca-a28d-b54af76ac3b7"
+      }
+    ]
+  }
+}

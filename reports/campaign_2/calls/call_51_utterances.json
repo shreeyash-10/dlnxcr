@@ -1,0 +1,263 @@
+[
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 1.28,
+    "end_sec": 2.58,
+    "text": "Hello? Hello?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9779891
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 3.36,
+    "end_sec": 3.86,
+    "text": "Hello?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.82267207
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 4.24,
+    "end_sec": 6.02,
+    "text": "Hello. Am I speaking with Sai?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.94005203
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 6.3999996,
+    "end_sec": 8.9,
+    "text": "This is Angelie from Crayo, your program adviser.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9246363
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 9.36,
+    "end_sec": 14.34,
+    "text": "You had expressed interest in our programs recently, and I've been assigned as your personal adviser.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9895258
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 14.815,
+    "end_sec": 16.035,
+    "text": "Do you have five minutes?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99989605
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 16.654999,
+    "end_sec": 17.395,
+    "text": "Yes, ma'am.",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.5,
+    "confidence": 0.910491
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 19.695,
+    "end_sec": 20.195,
+    "text": "Great.",
+    "sentiment_label": "positive",
+    "sentiment_score": 1.0,
+    "confidence": 0.98180777
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 20.735,
+    "end_sec": 33.31,
+    "text": "So before I tell you how Crio enables its learners to build the kind of projects that a developer earning 20 to 25 LPA does on a daily basis, I'd love to understand your profile a little better. Would that be okay?",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.0238,
+    "confidence": 0.9823263
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 34.49,
+    "end_sec": 34.99,
+    "text": "Yeah.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9996722
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 36.89,
+    "end_sec": 42.83,
+    "text": "Awesome. What are you currently doing? Are you working, studying, or in between roles right now?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99787635
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 43.77,
+    "end_sec": 45.23,
+    "text": "Yeah. I'm currently working.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99491864
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 50.555,
+    "end_sec": 53.855,
+    "text": "Got it. How many years of experience do you have in total?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.99981743
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 55.115,
+    "end_sec": 55.935,
+    "text": "I'm a fresher",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9173717
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 56.475002,
+    "end_sec": 58.41,
+    "text": "in approximately eight months.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.8592955
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 64.81,
+    "end_sec": 68.75,
+    "text": "Thank you for sharing that. What kind of work do you do day to day?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9988953
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 70.81,
+    "end_sec": 72.99,
+    "text": "I'm a SAP, CPI consultant.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.66937715
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 83.345,
+    "end_sec": 84.405,
+    "text": "That sounds interesting.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9970999
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 84.705,
+    "end_sec": 88.405,
+    "text": "Have you done any coding or worked on technical projects before?",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9961663
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 90.23,
+    "end_sec": 92.65,
+    "text": "Yeah. I worked on ML projects.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.90286183
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 105.065,
+    "end_sec": 110.925,
+    "text": "That's great to hear. What made you explore Krio? Is there a particular goal or challenge on your mind?",
+    "sentiment_label": "positive",
+    "sentiment_score": 0.0526,
+    "confidence": 0.97942704
+  },
+  {
+    "speaker_label": "speaker_1",
+    "start_sec": 113.865,
+    "end_sec": 114.925,
+    "text": "Looking for upscaling.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.73610216
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 126.74,
+    "end_sec": 130.76,
+    "text": "That makes complete sense. Upskilling can really open up new opportunities.",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9794939
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 131.3,
+    "end_sec": 134.52,
+    "text": "Based on what you've shared, it sounds like you're looking to",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9602141
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 134.875,
+    "end_sec": 151.0,
+    "text": "enhance your skills in a way that aligns with your career goals. Here is the thing, Sai. The skills you need don't take years to build if the approach is right. What takes time is figuring it out alone. Crio cuts through that by giving you the exact same experience",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9787275
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 151.45999,
+    "end_sec": 166.95087,
+    "text": "that a developer at a 20 LPA company has from day one, not months in. Before anyone joins our program, we invite them to a free trial workshop. It is hands on on the actual cryo platform, not a lecture or a webinar. You get to experience exactly how cryo teaches",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.98511237
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 167.25087,
+    "end_sec": 167.99088,
+    "text": "real projects,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9569759
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 168.37088,
+    "end_sec": 169.27087,
+    "text": "real tools,",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.91212523
+  },
+  {
+    "speaker_label": "speaker_0",
+    "start_sec": 169.57088,
+    "end_sec": 170.55087,
+    "text": "the same way our",
+    "sentiment_label": "neutral",
+    "sentiment_score": 0.0,
+    "confidence": 0.9537543
+  }
+]
